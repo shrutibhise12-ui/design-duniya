@@ -757,8 +757,9 @@ a.media:hover { text-decoration: none; }
 .ss .article__post-after figcaption { text-align: center; }
 .ss__narrow { max-width: 760px; margin-left: auto; margin-right: auto; }
 .ss__pull { margin: 44px 0 0; padding: 26px 0 0; border-top: 2px solid var(--ink); }
-.ss__pull p { font: 700 clamp(26px, 3vw, 40px)/1.15 var(--head); max-width: 24ch; }
-.ss__pull p::before { content: "“"; color: var(--hot); }
+.ss__pull { text-align: center; }
+.ss__pull p { margin: 0 auto; font: 700 clamp(24px, 3vw, 38px)/1.2 var(--head); max-width: 26ch; text-wrap: balance; }
+.ss__pull p::before { content: "“"; display: block; height: .55em; margin-bottom: .1em; font-size: 2.2em; line-height: 1; color: var(--hot); }
 .ss__lessons { margin-top: 22px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; counter-reset: l; }
 .ss__lessons li { counter-increment: l; position: relative; padding: 16px 0 0 0; border-top: 1px solid #d6d6d6; font-size: 17px; line-height: 1.55; }
 .ss__lessons b { display: block; font: 700 19px/1.25 var(--head); margin-bottom: 4px; }
