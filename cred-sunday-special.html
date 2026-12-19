@@ -760,6 +760,23 @@ a.media:hover { text-decoration: none; }
 .ss__pull { text-align: center; }
 .ss__pull p { margin: 0 auto; font: 700 clamp(24px, 3vw, 38px)/1.2 var(--head); max-width: 26ch; text-wrap: balance; }
 .ss__pull p::before { content: "“"; display: block; height: .55em; margin-bottom: .1em; font-size: 2.2em; line-height: 1; color: var(--hot); }
+.ss__leaders { display: flex; align-items: center; gap: 18px; margin-top: 22px; padding: 18px 20px; background: var(--board); }
+.ss__leaders b { display: block; font: 700 22px/1.2 var(--head); }
+.ss__leaders span { font-size: 14px; color: #333; }
+.ss__leaders .mono { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
+.ss__arrow { font-size: 28px; }
+.ss__years { margin-top: 24px; border-left: 3px solid var(--ink); }
+.ss__years li { position: relative; display: grid; grid-template-columns: 96px 1fr; gap: 16px; padding: 0 0 20px 22px; }
+.ss__years li::before { content: ""; position: absolute; left: -9px; top: 4px; width: 15px; height: 15px; border-radius: 50%; background: #fff; border: 3px solid var(--ink); }
+.ss__years li.is-lead::before { background: var(--board); }
+.ss__yr { font-size: 13px; line-height: 1.9; color: var(--mute); }
+.ss__years b { font: 700 19px/1.3 var(--head); }
+.ss__years p { margin-top: 4px; font-size: 16px; line-height: 1.55; color: #333; max-width: 62ch; }
+.ss__tag { display: inline-block; margin-left: 10px; padding: 2px 7px; background: var(--board); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; vertical-align: 3px; }
+@media (max-width: 719.98px) {
+  .ss__years li { grid-template-columns: 1fr; gap: 2px; }
+  .ss__leaders { flex-wrap: wrap; }
+}
 .ss__lessons { margin-top: 22px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; counter-reset: l; }
 .ss__lessons li { counter-increment: l; position: relative; padding: 16px 0 0 0; border-top: 1px solid #d6d6d6; font-size: 17px; line-height: 1.55; }
 .ss__src { margin-top: 6px; display: grid; gap: 6px; font-size: 14px; line-height: 1.45; }
@@ -807,7 +824,7 @@ a.media:hover { text-decoration: none; }
       <a href="#" data-share="x">X</a>
       <a href="#" data-share="linkedin">LinkedIn</a>
       <button type="button" data-share="copy">Copy link</button>
-      <p class="article__rail-read mono">9 min read</p>
+      <p class="article__rail-read mono">10 min read</p>
     </aside>
     <article class="article ss">
       <p class="ss__badge mono"><span>Sunday Special</span><span lang="hi">रविवार विशेष</span><span>No. 01</span></p>
@@ -816,7 +833,7 @@ a.media:hover { text-decoration: none; }
       <p class="article__standfirst">Five design systems in seven years, an ad that turned Rahul Dravid into a goon and a $900 million deal with Meta. This is the design story of CRED, the Indian app that treated a credit card bill like a luxury product.</p>
       <div class="article__by">
         <span class="article__avatar" aria-hidden="true">DD</span>
-        <p>By <b>DD Desk</b><br><span class="mono mute">20 Dec 2026 &nbsp;·&nbsp; 9 min read</span></p>
+        <p>By <b>DD Desk</b><br><span class="mono mute">20 Dec 2026 &nbsp;·&nbsp; 10 min read</span></p>
       </div>
       <figure class="article__hero">
         <div class="media"><img src="images/cred-sunday-special.jpg" alt="Three phones showing the CRED app today: a cream rewards screen offering rewards worth ₹32,000 for paying bills, a white credit score screen with a large 3D number 803 inside a glowing ring, and a home screen with a store card and a dark bottom bar with a round scan button in the middle."></div>
@@ -838,6 +855,7 @@ a.media:hover { text-decoration: none; }
           <li><a href="#ch-3">NeoPOP: the button that feels like a key</a></li>
           <li><a href="#ch-4">Ads that sold a feeling</a></li>
           <li><a href="#ch-5">From beautiful to useful</a></li>
+          <li><a href="#ch-history">CRED, year by year</a></li>
           <li><a href="#ch-6">What designers can take from CRED</a></li>
         </ol>
       </nav>
@@ -927,8 +945,33 @@ a.media:hover { text-decoration: none; }
         </figure>
       </section>
 
-      <section class="ss__ch" id="ch-6">
+      <section class="ss__ch" id="ch-history">
         <p class="ss__no mono">06</p>
+        <h2>CRED, year by year</h2>
+        <div class="ss__leaders">
+          <div><p class="mono mute">Founder &amp; CEO</p><b>Kunal Shah</b><span>2018 – June 2026</span></div>
+          <div class="ss__arrow" aria-hidden="true">→</div>
+          <div><p class="mono mute">Interim CEO</p><b>Miten Sampat</b><span>since 22 June 2026</span></div>
+        </div>
+        <ol class="ss__years">
+          <li><span class="ss__yr mono">2017</span><div><b>Kunal Shah exits FreeCharge</b><p>Axis Bank buys FreeCharge, the payments app Shah co-founded. The idea for his next company starts here.</p></div></li>
+          <li class="is-lead"><span class="ss__yr mono">2018</span><div><b>CRED is founded in Bengaluru</b><span class="ss__tag mono">Leadership</span><p>Kunal Shah starts CRED as founder and CEO. Investors including Sequoia and Ribbit put in about $30 million of seed money before launch.</p></div></li>
+          <li><span class="ss__yr mono">Nov 2018</span><div><b>The app launches</b><p>Members-only: you need a credit score of about 750 or more to join. Paying a credit card bill earns CRED coins. Design system: Topaz.</p></div></li>
+          <li><span class="ss__yr mono">2019</span><div><b>CRED 2.0</b><p>The Fabrik redesign brings cards drawn like real cards and richer rewards.</p></div></li>
+          <li class="is-lead"><span class="ss__yr mono">2020</span><div><b>New products, new design, a new right hand</b><span class="ss__tag mono">Leadership</span><p>RentPay and Stash arrive with the neumorphic Copper design. Miten Sampat joins to head strategy and finance.</p></div></li>
+          <li><span class="ss__yr mono">Apr 2021</span><div><b>A unicorn, and a goon</b><p>A $215 million round values CRED at $2.2 billion. The same month, Rahul Dravid’s “Indiranagar ka Gunda” ad goes viral.</p></div></li>
+          <li><span class="ss__yr mono">Dec 2021</span><div><b>Buys Happay</b><p>CRED moves into business expense management.</p></div></li>
+          <li><span class="ss__yr mono">2022</span><div><b>Peak value and NeoPOP</b><p>The valuation reaches $6.4 billion, and CRED open-sources its NeoPOP design system.</p></div></li>
+          <li><span class="ss__yr mono">Nov 2023</span><div><b>Charcoal</b><p>A calmer home screen built around your money and an Explore grid.</p></div></li>
+          <li><span class="ss__yr mono">2024</span><div><b>Kuvera in, Happay out</b><p>CRED buys the investment platform Kuvera (February) and sells Happay to MakeMyTrip (November).</p></div></li>
+          <li><span class="ss__yr mono">2025</span><div><b>A down round and a white home</b><p>A round led by GIC values CRED at $3.5 billion. In September the home screen turns white and the Yosemite event launches a bespoke card and the invite-only Sovereign club.</p></div></li>
+          <li class="is-lead"><span class="ss__yr mono">Jun 2026</span><div><b>The founder steps back</b><span class="ss__tag mono">Leadership</span><p>Meta invests about $900 million (₹8,550 crore) for roughly 20%, at a $4.5 billion valuation. On 22 June Kunal Shah steps down as CEO to lead WhatsApp globally, keeping his shares. Miten Sampat becomes interim CEO.</p></div></li>
+          <li><span class="ss__yr mono">Today</span><div><b>Next stop: IPO</b><p>CRED reported its first profitable quarter in 2026 and 1.7 crore members. Its board is working on a long-term leadership structure ahead of an eventual stock market listing.</p></div></li>
+        </ol>
+      </section>
+
+      <section class="ss__ch" id="ch-6">
+        <p class="ss__no mono">07</p>
         <h2>What designers can take from CRED</h2>
         <ul class="ss__lessons">
           <li><b>Name your system.</b> Topaz, Copper, NeoPOP: a named design system is easier to explain, defend and rally a team around than “the new UI”.</li>
@@ -947,7 +990,7 @@ a.media:hover { text-decoration: none; }
           <ul class="ss__src">
             <li><b>Design:</b> <a href="https://cred.club/design" rel="noopener">CRED</a>, <a href="https://github.com/CRED-CLUB" rel="noopener">GitHub</a>, <a href="https://homegrown.co.in/amp/story/homegrown-voices/cred-s-new-design-philosophy-channels-the-unbridled-creative-spirit-of-the-neo-pop-art-movemen" rel="noopener">Homegrown</a>, <a href="https://techradar.com/news/creds-latest-update-brings-a-redesign-and-new-finance-products" rel="noopener">TechRadar</a>, <a href="https://analyticsindiamag.com/ai-news-updates/cred-gets-a-new-design-upgrade-with-charcoal" rel="noopener">AIM</a>, <a href="https://uxplanet.org/creds-bold-redesign-from-aesthetic-to-action-2cb80581d672" rel="noopener">UX Planet</a></li>
             <li><b>Ads:</b> <a href="https://www.socialsamosa.com/brand-saga/brand-saga-cred-nostalgia-modern-marketing-8567301" rel="noopener">Social Samosa</a>, <a href="https://www.exchange4media.com/ipl-news/rahul-dravid-aka-indiranagar-ka-gunda-hits-it-out-of-the-park-in-creds-new-ipl-ad-112218.html" rel="noopener">exchange4media</a></li>
-            <li><b>Business:</b> <a href="https://www.businesstoday.in/technology/news/story/cred-launches-yosemite-with-elite-credit-card-sovereign-society-and-advanced-wealth-tools-494087-2025-09-15" rel="noopener">Business Today</a>, <a href="https://inc42.com/?p=531611" rel="noopener">Inc42</a>, <a href="https://www.businesswire.com/news/home/20260622947239/en/" rel="noopener">CRED</a>, <a href="https://www.outlookbusiness.com/corporate/cred-gets-900-mn-and-loses-its-founder-what-comes-next-for-the-fintech-startup" rel="noopener">Outlook Business</a></li>
+            <li><b>Business:</b> <a href="https://www.businesstoday.in/technology/news/story/cred-launches-yosemite-with-elite-credit-card-sovereign-society-and-advanced-wealth-tools-494087-2025-09-15" rel="noopener">Business Today</a>, <a href="https://inc42.com/?p=531611" rel="noopener">Inc42</a>, <a href="https://www.businesswire.com/news/home/20260622947239/en/" rel="noopener">CRED</a>, <a href="https://www.outlookbusiness.com/corporate/cred-gets-900-mn-and-loses-its-founder-what-comes-next-for-the-fintech-startup" rel="noopener">Outlook Business</a>, <a href="https://inc42.com/buzz/kunal-shah-leaves-cred-for-top-role-at-whatsapp/" rel="noopener">Inc42</a>, <a href="https://yourstory.com/2026/06/meta-rs-8550-cr-investment-cred-kunal-shah-lead-whatsapp" rel="noopener">YourStory</a>, <a href="https://en.wikipedia.org/wiki/Cred_(company)" rel="noopener">Wikipedia</a></li>
             <li><b>Images:</b> CRED on <a href="https://play.google.com/store/apps/details?id=com.dreamplug.androidapp" rel="noopener">Google Play</a>, the <a href="https://apps.apple.com/in/app/cred-credit-cards-bills-upi/id1428580080" rel="noopener">App Store</a> and <a href="https://dribbble.com/cred-design" rel="noopener">Dribbble</a>; <a href="https://yourstory.com/2018/12/app-friday-kunal-shah-cred" rel="noopener">YourStory</a>; <a href="https://thehardcopy.co/cred-product-design-case-study/" rel="noopener">The Hard Copy</a></li>
           </ul>
         </div>
