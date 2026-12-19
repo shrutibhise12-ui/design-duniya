@@ -784,6 +784,17 @@ a.media:hover { text-decoration: none; }
   .ss__leaders { flex-wrap: wrap; }
   .ss__jump-go { margin-left: 0; width: 100%; text-align: center; }
 }
+.ss__pods { margin-top: 24px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 24px; }
+.ss__pod-thumb { position: relative; display: flex; flex-direction: column; justify-content: space-between; aspect-ratio: 16 / 9; padding: 18px 20px; background: var(--bg); color: var(--fg); border-radius: 6px; overflow: hidden; text-decoration: none; box-shadow: 4px 4px 0 var(--ink); transition: transform 140ms ease, box-shadow 140ms ease; }
+.ss__pod-thumb:hover { text-decoration: none; transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
+.ss__pod-show { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; opacity: .85; }
+.ss__pod-title { padding-right: 64px; font: 700 clamp(20px, 2.2vw, 28px)/1.1 var(--head); text-wrap: balance; }
+.ss__pod-play { position: absolute; right: 18px; bottom: 16px; width: 52px; height: 52px; border-radius: 50%; background: var(--fg); }
+.ss__pod-play::after { content: ""; position: absolute; left: 21px; top: 16px; border-left: 16px solid var(--bg); border-top: 10px solid transparent; border-bottom: 10px solid transparent; }
+.ss__pod-dur { position: absolute; right: 16px; top: 14px; padding: 2px 6px; background: rgba(0,0,0,.65); color: #fff; font-size: 12px; border-radius: 3px; }
+.ss__pod-ch { margin-top: 12px; font-size: 12px; color: var(--mute); text-transform: uppercase; letter-spacing: .05em; }
+.ss__pod-desc { margin-top: 4px; font-size: 16px; line-height: 1.5; }
+.ss__pod-link { display: inline-block; margin-top: 6px; font-weight: 600; text-decoration: underline; text-underline-offset: .15em; }
 .ss__lessons { margin-top: 22px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; counter-reset: l; }
 .ss__lessons li { counter-increment: l; position: relative; padding: 16px 0 0 0; border-top: 1px solid #d6d6d6; font-size: 17px; line-height: 1.55; }
 .ss__src { margin-top: 6px; display: grid; gap: 6px; font-size: 14px; line-height: 1.45; }
@@ -798,6 +809,7 @@ a.media:hover { text-decoration: none; }
   .ss__cols { column-count: 1; }
   .ss__toc ol, .ss__lessons, .ss__pair { grid-template-columns: 1fr; }
   .ss__illus-row { grid-template-columns: 1fr 1fr; }
+  .ss__pods { grid-template-columns: 1fr; }
   .ss__illus-row img:last-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; object-fit: contain; background: #fff; }
   .ss__time { grid-template-columns: 1fr 1fr; }
 }
@@ -873,6 +885,7 @@ a.media:hover { text-decoration: none; }
           <li><a href="#ch-5">From beautiful to useful</a></li>
           <li><a href="#ch-history">CRED, year by year</a></li>
           <li><a href="#ch-6">What designers can take from CRED</a></li>
+          <li><a href="#ch-watch">Watch &amp; listen: CRED design podcasts</a></li>
         </ol>
       </nav>
 
@@ -1004,6 +1017,57 @@ a.media:hover { text-decoration: none; }
           <li><b>Share what you build.</b> Open-sourcing Synth and NeoPOP turned a company style into a public toolkit, and into a hiring magnet.</li>
           <li><b>Let the brand carry the mood.</b> The ads and the app told the same story, so neither had to explain everything.</li>
           <li><b>Know when to step back.</b> When the app became a daily payments tool, CRED made the paying screens plainer. Beauty that slows people down stops being a feature.</li>
+        </ul>
+      </section>
+
+      <section class="ss__ch" id="ch-watch">
+        <p class="ss__no mono">Watch &amp; listen</p>
+        <h2>CRED’s design, in its designers’ own words</h2>
+        <ul class="ss__pods">
+          <li class="ss__pod">
+            <a class="ss__pod-thumb" href="https://www.youtube.com/watch?v=nWuk46Ifl9E" rel="noopener" style="--bg:#5a3cf0;--fg:#ffd60a" aria-label="Watch The Story of Cred’s Design on YouTube">
+              <span class="ss__pod-show mono">Honestly</span>
+              <span class="ss__pod-title">The Story of Cred’s Design</span>
+              <span class="ss__pod-play" aria-hidden="true"></span>
+              <span class="ss__pod-dur mono">48 min</span>
+            </a>
+            <p class="ss__pod-ch mono">Honestly by Tanmay Bhat</p>
+            <p class="ss__pod-desc">Harish Sivaramakrishnan on why neumorphism, the CRED logo, and the Dravid ad that almost was.</p>
+            <a class="ss__pod-link" href="https://www.youtube.com/watch?v=nWuk46Ifl9E" rel="noopener">Watch on YouTube →</a>
+          </li>
+          <li class="ss__pod">
+            <a class="ss__pod-thumb" href="https://www.youtube.com/watch?v=WmVPDZc7Pg4" rel="noopener" style="--bg:#0e9f6e;--fg:#ffffff" aria-label="Watch Developing taste, meaningful art, money matters on YouTube">
+              <span class="ss__pod-show mono">Growth School</span>
+              <span class="ss__pod-title">Developing taste, meaningful art, money matters</span>
+              <span class="ss__pod-play" aria-hidden="true"></span>
+              <span class="ss__pod-dur mono">2 h 32 min</span>
+            </a>
+            <p class="ss__pod-ch mono">Growth School</p>
+            <p class="ss__pod-desc">A long talk with CRED’s design head on taste, art and why “design doesn’t solve problems”.</p>
+            <a class="ss__pod-link" href="https://www.youtube.com/watch?v=WmVPDZc7Pg4" rel="noopener">Watch on YouTube →</a>
+          </li>
+          <li class="ss__pod">
+            <a class="ss__pod-thumb" href="https://www.youtube.com/watch?v=rgGSWme4h6Q" rel="noopener" style="--bg:#111111;--fg:#ff9f1c" aria-label="Watch Building Beautiful Products on YouTube">
+              <span class="ss__pod-show mono">Upraised</span>
+              <span class="ss__pod-title">Building Beautiful Products</span>
+              <span class="ss__pod-play" aria-hidden="true"></span>
+              <span class="ss__pod-dur mono">1 h 41 min</span>
+            </a>
+            <p class="ss__pod-ch mono">Upraised</p>
+            <p class="ss__pod-desc">A fireside chat with Mona Gandhi on raising your quality bar and building customer love.</p>
+            <a class="ss__pod-link" href="https://www.youtube.com/watch?v=rgGSWme4h6Q" rel="noopener">Watch on YouTube →</a>
+          </li>
+          <li class="ss__pod">
+            <a class="ss__pod-thumb" href="https://www.youtube.com/watch?v=1b6Be2uEwoU" rel="noopener" style="--bg:#ff5fa2;--fg:#111111" aria-label="Watch Mindset of a Founding Designer on YouTube">
+              <span class="ss__pod-show mono">In The Haus</span>
+              <span class="ss__pod-title">Mindset of a Founding Designer</span>
+              <span class="ss__pod-play" aria-hidden="true"></span>
+              <span class="ss__pod-dur mono">1 h 30 min</span>
+            </a>
+            <p class="ss__pod-ch mono">Saksham Mendiratta (Lights Out)</p>
+            <p class="ss__pod-desc">What it takes to be the founding designer of a company like CRED, and when a product is ready to ship.</p>
+            <a class="ss__pod-link" href="https://www.youtube.com/watch?v=1b6Be2uEwoU" rel="noopener">Watch on YouTube →</a>
+          </li>
         </ul>
       </section>
 
