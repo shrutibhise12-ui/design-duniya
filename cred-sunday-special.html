@@ -765,6 +765,10 @@ a.media:hover { text-decoration: none; }
 .ss__leaders span { font-size: 14px; color: #333; }
 .ss__leaders .mono { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; }
 .ss__arrow { font-size: 28px; }
+.ss__jump { margin-top: 28px; color: var(--ink); text-decoration: none; transition: transform 140ms ease, box-shadow 140ms ease; box-shadow: 4px 4px 0 var(--ink); }
+.ss__jump:hover { text-decoration: none; transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
+.ss__jump-go { margin-left: auto; padding: 9px 14px; background: var(--ink); color: var(--board) !important; font-size: 12px !important; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
+.ss__jump + .ss__toc { margin-top: 20px; }
 .ss__years { margin-top: 24px; border-left: 3px solid var(--ink); }
 .ss__years li { position: relative; display: grid; grid-template-columns: 96px 1fr; gap: 16px; padding: 0 0 20px 22px; }
 .ss__years li::before { content: ""; position: absolute; left: -9px; top: 4px; width: 15px; height: 15px; border-radius: 50%; background: #fff; border: 3px solid var(--ink); }
@@ -776,6 +780,7 @@ a.media:hover { text-decoration: none; }
 @media (max-width: 719.98px) {
   .ss__years li { grid-template-columns: 1fr; gap: 2px; }
   .ss__leaders { flex-wrap: wrap; }
+  .ss__jump-go { margin-left: 0; width: 100%; text-align: center; }
 }
 .ss__lessons { margin-top: 22px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 32px; counter-reset: l; }
 .ss__lessons li { counter-increment: l; position: relative; padding: 16px 0 0 0; border-top: 1px solid #d6d6d6; font-size: 17px; line-height: 1.55; }
@@ -846,6 +851,13 @@ a.media:hover { text-decoration: none; }
         <div><dt class="mono">Play Store</dt><dd>5 Cr+</dd><p>downloads on Android</p></div>
         <div><dt class="mono">Valuation</dt><dd>$4.5B</dd><p>after Meta’s investment, June 2026</p></div>
       </dl>
+
+      <a class="ss__leaders ss__jump" href="#ch-history" aria-label="Jump to CRED's year-by-year timeline, 2018 to today">
+        <div><p class="mono mute">Founder &amp; CEO</p><b>Kunal Shah</b><span>2018 – June 2026</span></div>
+        <div class="ss__arrow" aria-hidden="true">→</div>
+        <div><p class="mono mute">Interim CEO</p><b>Miten Sampat</b><span>since 22 June 2026</span></div>
+        <span class="ss__jump-go mono">Timeline 2018 → today <span aria-hidden="true">↓</span></span>
+      </a>
 
       <nav class="ss__toc" aria-labelledby="toc-head">
         <p class="mono mute" id="toc-head">Inside this story</p>
