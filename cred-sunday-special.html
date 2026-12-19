@@ -751,6 +751,8 @@ a.media:hover { text-decoration: none; }
 .ss__time span { display: block; font-size: 13px; color: var(--mute); }
 .ss__time b { display: block; margin-top: 2px; font: 700 20px/1.2 var(--head); }
 .ss__time p { margin-top: 6px; font-size: 14px; line-height: 1.4; color: #333; }
+.ss__illus-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.ss__illus-row img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; }
 .ss__pair { display: grid; grid-template-columns: 0.9fr 1.3fr; gap: 24px; align-items: end; }
 .ss .article__post-after { background: none; padding: 0; margin-top: 40px; }
 .ss .article__post-after > * { max-width: none; }
@@ -795,6 +797,8 @@ a.media:hover { text-decoration: none; }
 @media (max-width: 719.98px) {
   .ss__cols { column-count: 1; }
   .ss__toc ol, .ss__lessons, .ss__pair { grid-template-columns: 1fr; }
+  .ss__illus-row { grid-template-columns: 1fr 1fr; }
+  .ss__illus-row img:last-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; object-fit: contain; background: #fff; }
   .ss__time { grid-template-columns: 1fr 1fr; }
 }
 </style>
@@ -917,9 +921,18 @@ a.media:hover { text-decoration: none; }
         <div class="ss__cols">
           <p>NeoPOP, CRED’s fourth system, is the one designers in India still copy. It arrived in 2022 as the app grew from bill payments into shopping, loans and more, and needed one look that worked for all of it. CRED says it borrows the philosophy of the neo-pop art movement.</p>
           <p>In an interview with Homegrown, CRED’s then head of design Harish Sivaramakrishnan traced the idea back to Edo-period Japan and to Takashi Murakami’s Superflat movement. The core idea, he said, is taking everyday objects and raising them to the level of art. A credit card bill, in other words, can be treated like a gallery piece.</p>
+          <p>That is why illustration is everywhere in the app. Rewards, offers and empty screens come with bright, playful pictures: checkerboard floors, glossy spheres, floating cash and bold, cartoon-like characters. They make a money app feel more like a toy shop than a bank.</p>
           <p>On screen, that means flat surfaces with hard 3D edges. A NeoPOP button is a slab: a face, a lit edge on one side, a darker edge below, and sometimes a shadow. Press it and it sinks, so it feels like a key on a keyboard rather than a sticker on glass. Designers can choose which edges show, tilt the button, and set how deep it “plunks” when tapped.</p>
           <p>In June 2022 CRED released NeoPOP as open source for Android, iOS, Flutter and the web. That was unusual for an Indian company. It let anyone build with the same buttons, cards and score meters, and it made CRED’s design team famous among developers, not only designers.</p>
         </div>
+        <figure class="article__post-after ss__illus">
+          <div class="ss__illus-row">
+            <img src="images/cred-sunday-special-illus-card.jpg" alt="Flat illustration of a figure in purple trousers and mint sleeves hugging a giant navy credit card while sitting on a stool, against a pale lilac circle." loading="lazy">
+            <img src="images/cred-sunday-special-illus-neopop.jpg" alt="NeoPOP illustration: the CRED logo on a mint green wall of diagonal lines, a blue path with stacks of cash running over a black and white checkerboard floor, pink pillars holding a percent sign and a rupee sign under glass domes, and glossy blue spheres." loading="lazy">
+            <img src="images/cred-sunday-special-illus-loop.jpg" alt="Bold outlined illustration of a pink character in a blue cap and purple top leaning inside a circle, with a small sparkle beside them." loading="lazy">
+          </div>
+          <figcaption class="mono" style="max-width:none">CRED’s illustrations over the years: a figure hugging its credit card (CRED 2.0, 2019), a NeoPOP world of checkerboard floors, glossy spheres and rupee signs (2022), and the thick-outlined characters of “The Surprise Loop”. Images: CRED on <a href="https://dribbble.com/shots/8871388-CRED-2-0-i-love-my-credit-card" rel="noopener">Dribbble</a>, CRED via <a href="https://homegrown.co.in/homegrown-voices/cred-s-new-design-philosophy-channels-the-unbridled-creative-spirit-of-the-neo-pop-art-movemen" rel="noopener">Homegrown</a>, CRED on <a href="https://dribbble.com/shots/20767826-The-Surprise-Loop" rel="noopener">Dribbble</a></figcaption>
+        </figure>
         <div class="ss__pair">
           <figure class="article__post-after">
             <img src="images/cred-sunday-special-neopop-button.jpg" alt="Diagram of a NeoPOP tilted button on a dark background: a white ‘Pay now’ slab seen at an angle, with labels for tilt angle, plunk angle, plunk and shadow." loading="lazy" style="display:block;width:100%;height:auto">
@@ -1003,7 +1016,7 @@ a.media:hover { text-decoration: none; }
             <li><b>Design:</b> <a href="https://cred.club/design" rel="noopener">CRED</a>, <a href="https://github.com/CRED-CLUB" rel="noopener">GitHub</a>, <a href="https://homegrown.co.in/amp/story/homegrown-voices/cred-s-new-design-philosophy-channels-the-unbridled-creative-spirit-of-the-neo-pop-art-movemen" rel="noopener">Homegrown</a>, <a href="https://techradar.com/news/creds-latest-update-brings-a-redesign-and-new-finance-products" rel="noopener">TechRadar</a>, <a href="https://analyticsindiamag.com/ai-news-updates/cred-gets-a-new-design-upgrade-with-charcoal" rel="noopener">AIM</a>, <a href="https://uxplanet.org/creds-bold-redesign-from-aesthetic-to-action-2cb80581d672" rel="noopener">UX Planet</a></li>
             <li><b>Ads:</b> <a href="https://www.socialsamosa.com/brand-saga/brand-saga-cred-nostalgia-modern-marketing-8567301" rel="noopener">Social Samosa</a>, <a href="https://www.exchange4media.com/ipl-news/rahul-dravid-aka-indiranagar-ka-gunda-hits-it-out-of-the-park-in-creds-new-ipl-ad-112218.html" rel="noopener">exchange4media</a></li>
             <li><b>Business:</b> <a href="https://www.businesstoday.in/technology/news/story/cred-launches-yosemite-with-elite-credit-card-sovereign-society-and-advanced-wealth-tools-494087-2025-09-15" rel="noopener">Business Today</a>, <a href="https://inc42.com/?p=531611" rel="noopener">Inc42</a>, <a href="https://www.businesswire.com/news/home/20260622947239/en/" rel="noopener">CRED</a>, <a href="https://www.outlookbusiness.com/corporate/cred-gets-900-mn-and-loses-its-founder-what-comes-next-for-the-fintech-startup" rel="noopener">Outlook Business</a>, <a href="https://inc42.com/buzz/kunal-shah-leaves-cred-for-top-role-at-whatsapp/" rel="noopener">Inc42</a>, <a href="https://yourstory.com/2026/06/meta-rs-8550-cr-investment-cred-kunal-shah-lead-whatsapp" rel="noopener">YourStory</a>, <a href="https://en.wikipedia.org/wiki/Cred_(company)" rel="noopener">Wikipedia</a></li>
-            <li><b>Images:</b> CRED on <a href="https://play.google.com/store/apps/details?id=com.dreamplug.androidapp" rel="noopener">Google Play</a>, the <a href="https://apps.apple.com/in/app/cred-credit-cards-bills-upi/id1428580080" rel="noopener">App Store</a> and <a href="https://dribbble.com/cred-design" rel="noopener">Dribbble</a>; <a href="https://yourstory.com/2018/12/app-friday-kunal-shah-cred" rel="noopener">YourStory</a>; <a href="https://thehardcopy.co/cred-product-design-case-study/" rel="noopener">The Hard Copy</a></li>
+            <li><b>Images:</b> CRED on <a href="https://play.google.com/store/apps/details?id=com.dreamplug.androidapp" rel="noopener">Google Play</a>, <a href="https://homegrown.co.in/homegrown-voices/cred-s-new-design-philosophy-channels-the-unbridled-creative-spirit-of-the-neo-pop-art-movemen" rel="noopener">Homegrown</a>, the <a href="https://apps.apple.com/in/app/cred-credit-cards-bills-upi/id1428580080" rel="noopener">App Store</a> and <a href="https://dribbble.com/cred-design" rel="noopener">Dribbble</a>; <a href="https://yourstory.com/2018/12/app-friday-kunal-shah-cred" rel="noopener">YourStory</a>; <a href="https://thehardcopy.co/cred-product-design-case-study/" rel="noopener">The Hard Copy</a></li>
           </ul>
         </div>
       </div>
