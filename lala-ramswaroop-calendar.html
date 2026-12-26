@@ -762,28 +762,101 @@ a.media:hover { text-decoration: none; }
         <div class="media"><img src="images/lala-ramswaroop-calendar.jpg" alt="Three 2027 Lala Ramswaroop calendar covers side by side: each has a red banner with the name in large Devanagari letters, a deity illustration and a January 2027 date grid."></div>
         <figcaption class="mono">The 2027 editions from Ramnarayan &amp; Sons (left), G.D. &amp; Sons (top right) and R.C. &amp; Sons (bottom right). Image: <a href="https://bestmediainfo.com/mediainfo/mediainfo-marketing/which-lala-ramswaroop-calendar-2027-is-original-jabalpur-12949949" rel="noopener">BestMediaInfo</a> (via Life of Sanatani/YouTube and Ye Hai Jabalpur)</figcaption>
       </figure>
-      <div class="article__cols3">
-        <p>If your family keeps a Hindu calendar on the kitchen wall, there’s a good chance it is a Lala Ramswaroop. Few pieces of Indian print design are as recognisable. It began in Jabalpur in 1934 as a free sheet that matched Hindu dates to English ones. Today it is 12 pages, one per month, and hangs in kitchens across the Hindi belt and in Indian homes abroad, <a href="https://www.lokmattimes.com/national/after-completing-91-years-jabalpurs-lala-ramswaroop-panchang-popular-in-foreign-lands" rel="noopener">IANS</a> reports. The 2027 edition is in shops now, and <a href="https://bestmediainfo.com/mediainfo/mediainfo-marketing/which-lala-ramswaroop-calendar-2027-is-original-jabalpur-12949949" rel="noopener">BestMediaInfo</a> found buyers can pick from three versions.</p>
-        <h2>A page built in layers</h2>
-        <p>Every month’s sheet follows the same plan. A red banner across the top carries the publisher’s name in big Devanagari letters, with a badge counting its years in print. Below it is a large, brightly coloured picture of a deity, and the month in bold: “जनवरी 2027”. The bottom half is the date grid. The days of the week sit down the side as round coloured badges (रवि, सोम, मंगल), and each date is a big numeral in a box, with the tithi printed small beneath it and tiny portraits marking festivals and jayantis.</p>
-        <p>Around the grid, every spare inch is filled. Side columns hold the month’s horoscope (राशिफल), auspicious timings (शुभ मुहूर्त), planetary positions (ग्रह स्थिति) and holidays. IANS lists the five parts of the panchang it carries: tithi, vara, nakshatra, yoga and karan.</p>
-        <h2>More almanac than calendar</h2>
-        <p>The dates are actually the smaller part. In 2016 a tax tribunal ruled that the Ramnarayan edition is a panchang, not a calendar, because the dates take up less than half of each page; the rest is almanac detail. That detail takes all year to prepare: publisher Prahlad Agrawal told IANS he works through the year to gather it, and the calculations are done with pandits, <a href="https://www.etvbharat.com/hindi/madhya-pradesh/state/jabalpur/jabalpur-lala-ramswaroop-calendar-history-90-year-old-know-history-of-ramswaroop-calendar/mp20231230153041227227844" rel="noopener">ETV Bharat</a> reported. One pandit, Narayan Shankar Vyas, has said he does the maths for all three rival editions.</p>
-        <h2>Three look-alikes</h2>
-        <p>After the founder’s death the family business split, and each part got its own trademark. So Ramnarayan &amp; Sons (dating itself to 1934), G.D. &amp; Sons and R.C. &amp; Sons (both 1937) all use the same layout, and one online shop sold all three at ₹50 each. Their covers differ mostly in small print: the word “Ramnarayan” and trademark numbers 70, 71 and 72; the initials G.D. and trademark 824178; or R.C., trademark 509976 B, copyright 72444 and a hologram. As Agrawal told IANS, it is “not just a calendar but the trust of millions of people”.</p>
+<style>
+/* Design case study layout (single readable column) */
+.cs { margin-top: 36px; max-width: 40em; font: 400 18px/1.72 var(--sans); color: #1a1a1a; }
+.cs p { margin: 0 0 1.1em; }
+.cs a { text-decoration: underline; text-underline-offset: 3px; }
+.cs__lede { font-size: 21px; line-height: 1.55; color: #111; }
+.cs__step { display: block; margin: 56px 0 6px; font: 600 13px/1 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--hot); }
+.cs h2 { font: 700 clamp(26px, 3.2vw, 34px)/1.1 var(--head); margin: 0 0 18px; letter-spacing: -0.01em; }
+.cs__stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 32px 0 8px; border-top: 2px solid var(--ink); border-bottom: 1px solid #d6d6d6; }
+.cs__stats div { padding: 16px 14px 14px 0; }
+.cs__stats div + div { padding-left: 16px; border-left: 1px solid #d6d6d6; }
+.cs__stats b { display: block; font: 800 clamp(28px, 3.6vw, 40px)/1 var(--head); color: var(--ink); }
+.cs__stats span { display: block; margin-top: 6px; font-size: 14px; line-height: 1.35; color: #555; }
+.cs__anat { margin: 28px 0 8px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 28px; align-items: start; max-width: none; width: min(100%, 980px); }
+.cs__pic { position: relative; margin: 0; }
+.cs__pic img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.cs__pin { position: absolute; transform: translate(-50%, -50%); width: 30px; height: 30px; border-radius: 50%; background: #111; color: #FFD60A; font: 800 15px/30px var(--head); text-align: center; box-shadow: 0 0 0 3px #FFD60A, 0 4px 10px rgba(0,0,0,.35); }
+.cs__legend { list-style: none; margin: 0; padding: 0; counter-reset: k; }
+.cs__legend li { position: relative; padding: 0 0 16px 44px; font-size: 16px; line-height: 1.5; }
+.cs__legend li::before { counter-increment: k; content: counter(k); position: absolute; left: 0; top: 0; width: 28px; height: 28px; border-radius: 50%; background: #111; color: #FFD60A; font: 800 14px/28px var(--head); text-align: center; }
+.cs__legend b { display: block; font-size: 17px; color: #111; }
+.cs__cap { margin-top: 10px; font: 400 12px/1.5 var(--mono, monospace); color: #666; }
+.cs__big { margin: 32px 0; padding: 26px 0; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 22px; align-items: center; }
+.cs__big b { font: 800 clamp(56px, 8vw, 92px)/0.9 var(--head); color: var(--hot); }
+.cs__big span { font: 700 clamp(19px, 2.2vw, 24px)/1.3 var(--head); color: #111; }
+.cs__three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 28px 0 12px; width: min(100%, 980px); max-width: none; }
+.cs__card { margin: 0; border-top: 4px solid #C8102E; padding-top: 12px; }
+.cs__card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: 4px; }
+.cs__card h3 { margin: 12px 0 4px; font: 700 18px/1.2 var(--head); }
+.cs__card p { margin: 0; font-size: 15px; line-height: 1.5; color: #333; }
+.cs__card .mono { display: block; margin-top: 8px; font-size: 11px; color: #777; }
+.cs__quote { margin: 44px 0 8px; padding-left: 22px; border-left: 6px solid #FFD60A; font: 700 clamp(24px, 3vw, 32px)/1.25 var(--head); color: #111; }
+.cs__quote cite { display: block; margin-top: 10px; font: 400 14px/1.4 var(--sans); font-style: normal; color: #666; }
+@media (max-width: 760px) {
+  .cs { font-size: 17px; }
+  .cs__lede { font-size: 19px; }
+  .cs__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cs__stats div:nth-child(3) { padding-left: 0; border-left: 0; border-top: 1px solid #d6d6d6; }
+  .cs__stats div:nth-child(4) { border-top: 1px solid #d6d6d6; }
+  .cs__anat, .cs__three { grid-template-columns: minmax(0, 1fr); }
+  .cs__big { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .cs__pin { width: 24px; height: 24px; font-size: 12px; line-height: 24px; }
+}
+</style>
+      <div class="cs">
+        <p class="cs__lede">If your family keeps a Hindu calendar on the kitchen wall, there’s a good chance it is a Lala Ramswaroop. It looks crowded at first glance, but every page follows a strict plan that hasn’t really changed in decades. The 2027 edition is in shops now, and it comes in three versions, <a href="https://bestmediainfo.com/mediainfo/mediainfo-marketing/which-lala-ramswaroop-calendar-2027-is-original-jabalpur-12949949" rel="noopener">BestMediaInfo</a> reports.</p>
+        <div class="cs__stats">
+          <div><b>1934</b><span>First printed in Jabalpur, as a free sheet</span></div>
+          <div><b>12</b><span>Pages, one for each month</span></div>
+          <div><b>3</b><span>Rival editions under one name</span></div>
+          <div><b>₹50</b><span>Each, at one online bookshop</span></div>
+        </div>
+
+        <span class="cs__step">01 · The job</span>
+        <h2>One sheet that tells you everything</h2>
+        <p>It started as a simple sheet that matched Hindu dates to English ones. Today it has to show the date, the tithi, the festivals, fasts, auspicious timings and the stars, all on one page you read from across the kitchen. It hangs in homes across north India and in Indian homes abroad, <a href="https://www.lokmattimes.com/national/after-completing-91-years-jabalpurs-lala-ramswaroop-panchang-popular-in-foreign-lands" rel="noopener">IANS</a> reports.</p>
+
+        <span class="cs__step">02 · Anatomy of a page</span>
+        <h2>Seven parts, always in the same place</h2>
+        <p>Every month’s sheet is built in the same layers, top to bottom. Here is the January 2027 page of the Ramnarayan &amp; Sons edition.</p>
       </div>
-      <figure class="article__post-after" style="background:none;padding:0">
-        <img src="images/lala-ramswaroop-ramnarayan.jpg" alt="The Ramnarayan &amp; Sons 2027 January page: red name banner, “रामनारायण पंचांग” in an arc over a goddess illustration, and a date grid with round weekday badges and small tithi text under each date." loading="lazy" style="display:block;width:100%;height:auto;margin:0 auto">
-        <figcaption class="mono" style="max-width:none">Ramnarayan &amp; Sons: the name arcs over the deity picture, and the weekdays run down the side as round badges. Image: <a href="https://bestmediainfo.com/mediainfo/mediainfo-marketing/which-lala-ramswaroop-calendar-2027-is-original-jabalpur-12949949" rel="noopener">BestMediaInfo</a> (via Life of Sanatani/YouTube)</figcaption>
-      </figure>
-      <figure class="article__post-after" style="background:none;padding:0">
-        <img src="images/lala-ramswaroop-gd.jpg" alt="The G.D. &amp; Sons 2027 edition: a goddess under a rainbow, boxed panels on both sides and the name on a red banner." loading="lazy" style="display:block;width:100%;height:auto;margin:0 auto">
-        <figcaption class="mono" style="max-width:none">G.D. &amp; Sons: boxed panels for horoscope and auspicious timings frame the picture. Image: <a href="https://bestmediainfo.com/mediainfo/mediainfo-marketing/which-lala-ramswaroop-calendar-2027-is-original-jabalpur-12949949" rel="noopener">BestMediaInfo</a> (via Ye Hai Jabalpur)</figcaption>
-      </figure>
-      <figure class="article__post-after" style="background:none;padding:0">
-        <img src="images/lala-ramswaroop-rc.jpg" alt="The R.C. &amp; Sons 2027 edition: “1937 से...आज तक”, copyright and trademark numbers on the red banner, a Ram illustration and side panels for planetary positions." loading="lazy" style="display:block;width:100%;height:auto;margin:0 auto">
-        <figcaption class="mono" style="max-width:none">R.C. &amp; Sons: trademark and copyright numbers sit right on the banner, with planetary positions in a side panel. Image: <a href="https://bestmediainfo.com/mediainfo/mediainfo-marketing/which-lala-ramswaroop-calendar-2027-is-original-jabalpur-12949949" rel="noopener">BestMediaInfo</a> (via Ye Hai Jabalpur)</figcaption>
-      </figure>
+      <div class="cs cs__anat">
+        <figure class="cs__pic">
+          <img src="images/lala-ramswaroop-ramnarayan.jpg" alt="The Ramnarayan &amp; Sons January 2027 page, with numbered markers on its name banner, years badge, deity picture, month, weekday badges, date boxes and side columns." loading="lazy">
+          <span class="cs__pin" style="left:50.5%;top:3.6%" aria-hidden="true">1</span><span class="cs__pin" style="left:10.5%;top:2.6%" aria-hidden="true">2</span><span class="cs__pin" style="left:58%;top:19%" aria-hidden="true">3</span><span class="cs__pin" style="left:71%;top:34.5%" aria-hidden="true">4</span><span class="cs__pin" style="left:25.3%;top:53%" aria-hidden="true">5</span><span class="cs__pin" style="left:64.5%;top:52.6%" aria-hidden="true">6</span><span class="cs__pin" style="left:94%;top:64%" aria-hidden="true">7</span>
+          <figcaption class="cs__cap">Image: <a href="https://bestmediainfo.com/mediainfo/mediainfo-marketing/which-lala-ramswaroop-calendar-2027-is-original-jabalpur-12949949" rel="noopener">BestMediaInfo</a> (via Life of Sanatani/YouTube). Numbers added by Design Duniya.</figcaption>
+        </figure>
+        <ol class="cs__legend">
+          <li><b>Name banner</b>A red strip with the publisher’s name in big Devanagari letters. It is the first thing you read, and the brand.</li>
+          <li><b>Years badge</b>A small seal counting years in print (94 here), a quick sign of trust.</li>
+          <li><b>Deity art</b>A large, bright picture of a god or goddess in the middle, often with portraits and the tricolour around it.</li>
+          <li><b>The month</b>“जनवरी 2027” in heavy type, so you can find the page fast.</li>
+          <li><b>Weekday badges</b>Round coloured badges run down the side: रवि, सोम, मंगल, so each row is a day of the week.</li>
+          <li><b>Date boxes</b>Big numerals for the dates, with the tithi printed small beneath and tiny portraits marking festivals.</li>
+          <li><b>Side columns</b>Every spare inch holds the horoscope (राशिफल), muhurat, planetary positions and holidays.</li>
+        </ol>
+      </div>
+      <div class="cs">
+        <span class="cs__step">03 · The hidden layer</span>
+        <h2>More almanac than calendar</h2>
+        <div class="cs__big"><b>&lt;½</b><span>of each page is dates. The rest is panchang detail, which is why people buy it.</span></div>
+        <p>A tax tribunal said so in 2016, ruling the Ramnarayan edition a panchang rather than a calendar for exactly that reason. IANS lists the five parts it carries: tithi, vara, nakshatra, yoga and karan. Filling them takes all year: publisher Prahlad Agrawal told IANS he works through the year to gather it, and the calculations are done with pandits, <a href="https://www.etvbharat.com/hindi/madhya-pradesh/state/jabalpur/jabalpur-lala-ramswaroop-calendar-history-90-year-old-know-history-of-ramswaroop-calendar/mp20231230153041227227844" rel="noopener">ETV Bharat</a> reported. One pandit, Narayan Shankar Vyas, has said he does the maths for all three rival editions.</p>
+
+        <span class="cs__step">04 · Same design, three brands</span>
+        <h2>Spot the difference</h2>
+        <p>After the founder’s death the family business split and each part got its own trademark. All three use the same layout, so the small print on the cover does the work a logo normally would.</p>
+      </div>
+      <div class="cs cs__three">
+        <figure class="cs__card"><img src="images/lala-ramswaroop-ramnarayan.jpg" alt="Ramnarayan &amp; Sons 2027 cover." loading="lazy"><h3>Ramnarayan &amp; Sons</h3><p>Dates itself to 1934. Look for the word “Ramnarayan” and trademark numbers 70, 71 and 72.</p><span class="mono">Image: BestMediaInfo via Life of Sanatani</span></figure>
+        <figure class="cs__card"><img src="images/lala-ramswaroop-gd.jpg" alt="G.D. &amp; Sons 2027 cover." loading="lazy"><h3>G.D. &amp; Sons</h3><p>Dates itself to 1937. Look for the initials G.D. and trademark number 824178.</p><span class="mono">Image: BestMediaInfo via Ye Hai Jabalpur</span></figure>
+        <figure class="cs__card"><img src="images/lala-ramswaroop-rc.jpg" alt="R.C. &amp; Sons 2027 cover." loading="lazy"><h3>R.C. &amp; Sons</h3><p>Dates itself to 1937. Look for R.C., trademark 509976 B, copyright 72444 and a hologram.</p><span class="mono">Image: BestMediaInfo via Ye Hai Jabalpur</span></figure>
+      </div>
+      <div class="cs">
+        <blockquote class="cs__quote">“Not just a calendar but the trust of millions of people.”<cite>Prahlad Agrawal, Ramnarayan &amp; Sons, to IANS</cite></blockquote>
+      </div>
       <div class="article__facts">
         <div><p class="mono mute">What changed</p><p>Each month’s page stacks a red name banner, a large deity picture, the month in bold and a dense date grid, with panchang details filling every margin. Three rival 2027 editions now share that same formula.</p></div>
         <div><p class="mono mute">Why it works</p><ul class="why"><li>A fixed structure means readers know where to look for a tithi or a muhurat in any month.</li><li>Big numerals and colour-coded weekday badges keep the dates readable inside a crowded page.</li><li>The look is so familiar that rivals copy it, and the trademark small print has to do the work of a logo.</li></ul></div>
