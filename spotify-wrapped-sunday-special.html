@@ -7,16 +7,16 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>How Spotify Wrapped made your listening worth sharing — Design Duniya</title>
+<title>How Spotify Wrapped gets 300 million people to show off their data — Design Duniya</title>
 <script defer src="/_vercel/insights/script.js"></script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8109495374456141" crossorigin="anonymous"></script>
-<meta name="description" content="A new look every year, billboards that joke about your playlists, a flop that taught it a lesson and 300 million people tapping through it: the design story of Spotify Wrapped.">
+<meta name="description" content="A new look every year, billboards that joke about your playlists and a flop that taught it a lesson: the design story of Spotify Wrapped, the recap people can’t wait to post.">
 <meta name="theme-color" content="#FFD60A">
 <link rel="canonical" href="https://www.designduniya.in/spotify-wrapped-sunday-special.html">
 <meta property="og:site_name" content="Design Duniya">
 <meta property="og:type" content="article">
-<meta property="og:title" content="How Spotify Wrapped made your listening worth sharing — Design Duniya">
-<meta property="og:description" content="A new look every year, billboards that joke about your playlists, a flop that taught it a lesson and 300 million people tapping through it: the design story of Spotify Wrapped.">
+<meta property="og:title" content="How Spotify Wrapped gets 300 million people to show off their data — Design Duniya">
+<meta property="og:description" content="A new look every year, billboards that joke about your playlists and a flop that taught it a lesson: the design story of Spotify Wrapped, the recap people can’t wait to post.">
 <meta property="og:url" content="https://www.designduniya.in/spotify-wrapped-sunday-special.html">
 <meta property="og:image" content="https://www.designduniya.in/images/spotify-wrapped-sunday-special.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -719,6 +719,67 @@ a.media:hover { text-decoration: none; }
 <body>
 
 <style>
+/* Design case study layout (single readable column) */
+.cs { margin-top: 36px; max-width: 40em; font: 400 18px/1.72 var(--sans); color: #1a1a1a; }
+.cs p { margin: 0 0 1.1em; }
+.cs a { text-decoration: underline; text-underline-offset: 3px; }
+.cs__lede { font-size: 21px; line-height: 1.55; color: #111; }
+.cs__step { display: block; margin: 56px 0 6px; font: 600 13px/1 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--hot); }
+.cs h2 { font: 700 clamp(26px, 3.2vw, 34px)/1.1 var(--head); margin: 0 0 18px; letter-spacing: -0.01em; }
+.cs__stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 32px 0 8px; border-top: 2px solid var(--ink); border-bottom: 1px solid #d6d6d6; }
+.cs__stats div { padding: 16px 14px 14px 0; }
+.cs__stats div + div { padding-left: 16px; border-left: 1px solid #d6d6d6; }
+.cs__stats b { display: block; font: 800 clamp(28px, 3.6vw, 40px)/1 var(--head); color: var(--ink); }
+.cs__stats span { display: block; margin-top: 6px; font-size: 14px; line-height: 1.35; color: #555; }
+.cs__anat { margin: 28px 0 8px; max-width: none; width: 100%; }
+.cs__pic { position: relative; margin: 0; }
+.cs__pic img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.cs__pin { position: absolute; transform: translate(-50%, -50%); width: 38px; height: 38px; border-radius: 50%; background: #111; color: #FFD60A; font: 800 18px/38px var(--head); text-align: center; box-shadow: 0 0 0 3px #FFD60A, 0 6px 14px rgba(0,0,0,.4); cursor: pointer; transition: transform .15s, background .15s, color .15s; }
+.cs__pin.is-on, .cs__pin:hover { transform: translate(-50%, -50%) scale(1.18); background: #FFD60A; color: #111; box-shadow: 0 0 0 3px #111, 0 6px 14px rgba(0,0,0,.4); }
+.cs__cap { margin: 10px 0 0; font: 400 12px/1.5 var(--mono, monospace); color: #666; }
+.cs__legend { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; counter-reset: k; }
+.cs__legend li { position: relative; padding: 14px 8px 14px 52px; border-top: 1px solid #d6d6d6; font-size: 15px; line-height: 1.45; color: #444; cursor: default; transition: background .15s; border-radius: 4px; }
+.cs__legend li::before { counter-increment: k; content: counter(k); position: absolute; left: 6px; top: 14px; width: 32px; height: 32px; border-radius: 50%; background: #111; color: #FFD60A; font: 800 15px/32px var(--head); text-align: center; }
+.cs__legend li.is-on { background: #FFF6C2; }
+.cs__legend li.is-on::before { background: #FFD60A; color: #111; }
+.cs__legend b { display: block; margin-bottom: 2px; font: 700 17px/1.25 var(--head); color: #111; }
+.cs__legend li:last-child { grid-column: 1 / -1; }
+.cs__big { margin: 32px 0; padding: 26px 0; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 22px; align-items: center; }
+.cs__big b { font: 800 clamp(56px, 8vw, 92px)/0.9 var(--head); color: var(--hot); }
+.cs__big span { font: 700 clamp(19px, 2.2vw, 24px)/1.3 var(--head); color: #111; }
+.cs__three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 28px 0 12px; width: min(100%, 980px); max-width: none; }
+.cs__card { margin: 0; border-top: 4px solid #C8102E; padding-top: 12px; }
+.cs__card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: 4px; }
+.cs__card h3 { margin: 12px 0 4px; font: 700 18px/1.2 var(--head); }
+.cs__card p { margin: 0; font-size: 15px; line-height: 1.5; color: #333; }
+.cs__card .mono { display: block; margin-top: 8px; font-size: 11px; color: #777; }
+.cs__quote { margin: 44px 0 8px; padding-left: 22px; border-left: 6px solid #FFD60A; font: 700 clamp(24px, 3vw, 32px)/1.25 var(--head); color: #111; }
+.cs__quote cite { display: block; margin-top: 10px; font: 400 14px/1.4 var(--sans); font-style: normal; color: #666; }
+@media (max-width: 760px) {
+  .cs { font-size: 17px; }
+  .cs__lede { font-size: 19px; }
+  .cs__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cs__stats div:nth-child(3) { padding-left: 0; border-left: 0; border-top: 1px solid #d6d6d6; }
+  .cs__stats div:nth-child(4) { border-top: 1px solid #d6d6d6; }
+  .cs__three { grid-template-columns: minmax(0, 1fr); }
+  .cs__legend { grid-template-columns: minmax(0, 1fr); }
+  .cs__legend li:last-child { grid-column: auto; }
+  .cs__big { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .cs__pin { width: 26px; height: 26px; font-size: 13px; line-height: 26px; box-shadow: 0 0 0 2px #FFD60A, 0 3px 8px rgba(0,0,0,.4); }
+}
+/* Sunday Special case study: phone anatomy sits beside its legend */
+.ss .cs__anat { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 36px; align-items: center; width: 100%; max-width: none; }
+.ss .cs__anat .cs__pic img { border-radius: 28px; }
+.ss .cs__anat .cs__legend { grid-template-columns: minmax(0, 1fr); margin: 0; }
+.ss .cs__anat .cs__legend li:last-child { grid-column: auto; }
+.ss__ch > .cs__step { margin-top: 0; }
+.ss .ss__toc { margin-top: 36px; }
+@media (max-width: 760px) {
+  .ss .cs__anat { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .ss .cs__anat .cs__pic { max-width: 320px; margin: 0 auto; }
+}
+</style>
+<style>
 /* Sunday Special: long-read article */
 .ss__badge { display: inline-flex; flex-wrap: wrap; gap: 0; margin-bottom: 18px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
 .ss__badge span { padding: 6px 10px; background: var(--ink); color: var(--board); }
@@ -858,9 +919,9 @@ a.media:hover { text-decoration: none; }
     </aside>
     <article class="article ss">
       <p class="ss__badge mono"><span>Sunday Special</span><span lang="hi">रविवार विशेष</span><span>No. 02</span></p>
-      <p class="article__kick mono">Deep dive <span>/</span> Spotify Wrapped</p>
-      <h1 class="article__title">How Spotify Wrapped made your listening worth sharing</h1>
-      <p class="article__standfirst">A new look every year, billboards that joke about your playlists, a flop that taught it a lesson and more than 300 million people tapping through it. This is the design story of Spotify Wrapped, the year-end recap that turned personal data into a December ritual.</p>
+      <p class="article__kick mono">Design case study <span>/</span> Spotify Wrapped</p>
+      <h1 class="article__title">How Spotify Wrapped gets 300 million people to show off their data</h1>
+      <p class="article__standfirst">A new look every year, billboards that joke about your playlists and a flop that taught it a lesson. This is the design story of Spotify Wrapped, the year-end recap that turned personal data into a December ritual.</p>
       <div class="article__by">
         <span class="article__avatar" aria-hidden="true">DD</span>
         <p>By <b>DD Desk</b><br><span class="mono mute">27 Dec 2026 &nbsp;·&nbsp; 10 min read</span></p>
@@ -870,141 +931,162 @@ a.media:hover { text-decoration: none; }
         <figcaption class="mono">The 2026 Wrapped key art: contour lines from topographic maps, blurred into a glowing swirl. Image: <a href="https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/" rel="noopener">Spotify</a></figcaption>
       </figure>
 
-      <dl class="ss__stats">
-        <div><dt class="mono">First edition</dt><dd>2015</dd><p>as “Year in Music”, renamed Wrapped in 2016</p></div>
-        <div><dt class="mono">People reached</dt><dd>300M+</dd><p>interacted with Wrapped in 2025</p></div>
-        <div><dt class="mono">Shares</dt><dd>630M+</dd><p>in 56 languages, 2025 campaign</p></div>
-        <div><dt class="mono">Spotify users</dt><dd>788M</dd><p>monthly listeners, Sept 2026 quarter</p></div>
-      </dl>
-
-      <a class="ss__leaders ss__jump" href="#ch-history" aria-label="Jump to the Wrapped year-by-year timeline, 2015 to 2026">
-        <div><p class="mono mute">First edition</p><b>Year in Music</b><span>2015, about 5 million users</span></div>
-        <div class="ss__arrow" aria-hidden="true">→</div>
-        <div><p class="mono mute">This year</p><b>2026 Wrapped</b><span>out since 2 December</span></div>
-        <span class="ss__jump-go mono">Timeline 2015 → today <span aria-hidden="true">↓</span></span>
-      </a>
+      <div class="cs">
+        <p class="cs__lede">Every December, hundreds of millions of people post screenshots of their own listening data, and they do it for free. Spotify Wrapped is the reason. It began in 2015 as a web page and is now the year’s most shared piece of product design. This case study looks at how it works: the brief, the anatomy of one story, ten years of looks, the year it went wrong and what designers can borrow.</p>
+        <div class="cs__stats">
+          <div><b>2015</b><span>first edition, as “Year in Music”</span></div>
+          <div><b>300M+</b><span>people interacted with Wrapped in 2025</span></div>
+          <div><b>630M+</b><span>shares in 56 languages, 2025</span></div>
+          <div><b>788M</b><span>monthly Spotify users, Sept 2026 quarter</span></div>
+        </div>
+      </div>
 
       <nav class="ss__toc" aria-labelledby="toc-head">
-        <p class="mono mute" id="toc-head">Inside this story</p>
+        <p class="mono mute" id="toc-head">Inside this case study</p>
         <ol>
-          <li><a href="#ch-1">A year-end list becomes your story</a></li>
-          <li><a href="#ch-2">Ten Wrappeds, ten different looks</a></li>
-          <li><a href="#ch-3">2026: map lines that move to music</a></li>
-          <li><a href="#ch-4">Billboards that read your playlists</a></li>
-          <li><a href="#ch-5">The year Wrapped flopped</a></li>
-          <li><a href="#ch-6">Wrapped in India</a></li>
-          <li><a href="#ch-history">Wrapped, year by year</a></li>
-          <li><a href="#ch-7">What designers can take from Wrapped</a></li>
+          <li><a href="#ch-1">The brief: make a year worth sharing</a></li>
+          <li><a href="#ch-anatomy">Anatomy of a Wrapped story</a></li>
+          <li><a href="#ch-2">Ten years, ten looks</a></li>
+          <li><a href="#ch-3">The 2026 system: map lines that move</a></li>
+          <li><a href="#ch-4">Outside the app: billboards</a></li>
+          <li><a href="#ch-5">What went wrong in 2024</a></li>
+          <li><a href="#ch-6">The India angle</a></li>
+          <li><a href="#ch-history">Year by year, 2015 to 2026</a></li>
+          <li><a href="#ch-7">Takeaways for designers</a></li>
         </ol>
       </nav>
 
-      <section class="ss__ch" id="ch-1">
-        <p class="ss__no mono">01</p>
-        <h2>A year-end list becomes your story</h2>
-        <div class="ss__cols">
-          <p>Every December, music services publish a list of the year’s biggest songs. Spotify did that too, until 2015, when it tried something different. Its “Year in Music” had three layers: the world’s top charts, each artist’s year, and, for the first time, each listener’s own year. Spotify says more than 5 million people used it.</p>
-          <p>In 2016 the idea got a new name, Wrapped, and a playlist that is still its backbone: “Your Top Songs”. For the next three years Wrapped lived on a website. In 2018 you could guess how many minutes you had streamed, see your top genres and new artists, then share a card to Instagram, Twitter or Facebook.</p>
-          <p>The big change came in 2019, when Wrapped moved inside the Spotify app. It was laid out like Instagram Stories: full-screen cards you tap through, each one ending in something worth posting. That format is why Wrapped spread. Your stats were no longer a report; they were a set of posts, already sized for your phone. (The artist Jewel Ham has said she pitched the Stories idea as a Spotify intern in 2019; Spotify told Refinery29 that its internal review found that was not the case.)</p>
-          <p>Building it is a big data job. For 2019, Spotify’s then VP of engineering Tyson Singer explained how the company worked through a decade of listening for more than 200 million users. Today Wrapped counts listening from January to mid-November, filters out background sounds like white noise, and leaves Private Mode listening out of the taste-based stories.</p>
-        </div>
-        <figure class="article__post-after">
-          <img src="images/spotify-wrapped-sunday-special-status.jpg" alt="Three 2026 Wrapped screens on dark purple: shiny 3D charms of a heart lock, binoculars and cherries under the line ‘You and your music had chemistry’; a ‘Your sound status: Married’ screen with two glossy cherries joined at the stem; and an Audio Twin screen saying your twin is close to Barcelona, Spain, with their age, star sign, usual listening time and join date." loading="lazy" style="display:block;width:100%;height:auto">
-          <figcaption class="mono" style="max-width:none">Wrapped today, one tap at a time: the new Sound Status (here, “Married”) and Audio Twin, which pairs you with a stranger abroad who shares your taste. Screens cut out and arranged by Design Duniya. Images: <a href="https://newsroom.spotify.com/2026-12-02/wrapped-listening-place-sound-status/" rel="noopener">Spotify</a></figcaption>
-        </figure>
-      </section>
+      <div class="cs" id="ch-1">
+        <span class="cs__step">01 · The brief</span>
+        <h2>Make a year of listening worth sharing</h2>
+        <p>Every December, music services publish a list of the year’s biggest songs. Spotify did that too, until 2015, when it tried something different. Its “Year in Music” had three layers: the world’s top charts, each artist’s year and, for the first time, each listener’s own year. Spotify says more than 5 million people used it.</p>
+        <p>In 2016 the idea got a new name, Wrapped, and a playlist that is still its backbone: “Your Top Songs”. For three years Wrapped lived on a website. In 2018 you could guess how many minutes you had streamed, see your top genres and new artists, then share a card to Instagram, Twitter or Facebook.</p>
+        <p>The real design shift came in 2019, when Wrapped moved inside the Spotify app and was laid out like Instagram Stories: full-screen cards you tap through, each one ending in something worth posting. Your stats stopped being a report. They became a set of posts, already sized for your phone. (The artist Jewel Ham has said she pitched the Stories idea as a Spotify intern in 2019; Spotify told Refinery29 that its internal review found that was not the case.)</p>
+        <p>Behind the screens is a large data job. For 2019, Spotify’s then VP of engineering Tyson Singer explained how the company processed a decade of listening for more than 200 million users. Today Wrapped counts listening from January to mid-November, filters out background sounds like white noise, and leaves Private Mode listening out of the taste-based stories.</p>
+      </div>
 
-      <section class="ss__ch" id="ch-2">
-        <p class="ss__no mono">02</p>
-        <h2>Ten Wrappeds, ten different looks</h2>
-        <div class="ss__cols">
-          <p>Most products keep one look for years. Wrapped throws its look away every December. The data stories stay familiar, but the colours, type, shapes and motion are new each time, so nobody can mistake this year’s posts for last year’s.</p>
-        </div>
-        <ol class="ss__time">
-          <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2015.jpg" alt="The 2015 Year in Music page: a pink and blue duotone photo behind the words Year in Music and a Get your Year in Music button." loading="lazy"></figure><span class="mono">2015</span><b>Year in Music</b><p>A web page in Spotify’s duotone style of the time, with a log-in button for your own stats.</p><p class="ss__cred mono">The first edition. Image: <a href="https://newsroom.spotify.com/2024-12-04/10-years-spotify-wrapped/" rel="noopener">Spotify</a></p></li>
-          <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2018.jpg" alt="A lilac 2018 Wrapped graphic: a big yellow 2018 with small square artist photos scattered around it and the line What the World Listened to in." loading="lazy"></figure><span class="mono">2018</span><b>Big numbers</b><p>Huge yellow years and pastel blocks. Still a website, with share cards for social media.</p><p class="ss__cred mono">2018 Wrapped. Image: <a href="https://newsroom.spotify.com/2018-12-06/relive-your-year-in-music-with-spotify-wrapped-2018/" rel="noopener">Spotify</a></p></li>
-          <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2019.jpg" alt="Two 2019 Wrapped phone screens on lime green: a dark Wrapped 2019 home with tiles for Your Top Songs 2019 and Best of the Decade, and a hot pink screen saying your sound changed with the seasons, with the word Spring." loading="lazy"></figure><span class="mono">2019</span><b>Inside the app</b><p>Lime and hot pink, a look back at the decade, and the tap-through story format.</p><p class="ss__cred mono">The first in-app Wrapped. Image: <a href="https://newsroom.spotify.com/2019-12-05/spotify-wrapped-2019-reveals-your-streaming-trends-from-2010-to-now/" rel="noopener">Spotify</a></p></li>
-          <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2020.jpg" alt="Rows of #2020WRAPPED in fat rounded letters on pink, some rows flipped upside down, in blue, peach and red gradients." loading="lazy"></figure><span class="mono">2020</span><b>Quizzes and badges</b><p>Gradient type on pink, plus quizzes, your top song’s journey and podcast minutes.</p><p class="ss__cred mono">2020 Wrapped. Image: <a href="https://newsroom.spotify.com/2020-12-01/6-new-features-to-unwrap-in-your-spotify-2020-wrapped/" rel="noopener">Spotify</a></p></li>
-          <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2021.jpg" alt="Three 2021 Wrapped phone screens on pale pink: a red swirl of the number 2021, and two Audio Aura screens with soft blurred gradients of orange, pink and lilac." loading="lazy"></figure><span class="mono">2021</span><b>Audio Aura</b><p>Your two strongest moods, turned into a soft swirl of colour. Also Wrapped Blend.</p><p class="ss__cred mono">Audio Aura. Image: <a href="https://newsroom.spotify.com/2021-12-01/learn-more-about-the-audio-aura-in-your-spotify-2021-wrapped-with-aura-reader-mystic-michaela/" rel="noopener">Spotify</a></p></li>
-          <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2022.jpg" alt="The 2022 Wrapped logo on purple: the word Wrapped in yellow over a big black 22, on an orange starburst framed by yellow dots." loading="lazy"></figure><span class="mono">2022</span><b>16 personalities</b><p>Loud stickers and starbursts, and a listening personality from 16 types.</p><p class="ss__cred mono">2022 Wrapped. Image: <a href="https://newsroom.spotify.com/2022-11-30/get-to-know-your-music-listening-personality-from-2022-wrapped/" rel="noopener">Spotify</a></p></li>
-          <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2023.jpg" alt="Three 2023 Wrapped phone screens on swirling purple and red: a coral 2023 Wrapped title, a lilac top artist screen, and a Shapeshifter listening card." loading="lazy"></figure><span class="mono">2023</span><b>Early-2000s</b><p>A design inspired by the early aughts, plus Sound Town and “Me in 2023”.</p><p class="ss__cred mono">2023 Wrapped. Image: <a href="https://newsroom.spotify.com/2023-11-29/wrapped-user-experience-2023/" rel="noopener">Spotify</a></p></li>
-          <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2024.jpg" alt="A city building at sunset wrapped in dark green 2024 Wrapped billboards, with a giant gold 3D Spotify logo on each corner." loading="lazy"></figure><span class="mono">2024</span><b>Ten years, new type</b><p>A bold, layered look and a new typeface, Spotify Mix, on billboards around the world.</p><p class="ss__cred mono">2024 Wrapped outdoors in Los Angeles. Image: <a href="https://newsroom.spotify.com/2024-12-04/10-years-spotify-wrapped/" rel="noopener">Spotify</a></p></li>
-          <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2025.jpg" alt="The 2025 Wrapped logo on grainy black: the word Wrapped in black on a white strip, a gold 2025 behind it, black and white checker stripes and a white scribble." loading="lazy"></figure><span class="mono">2025</span><b>Visual mixtape</b><p>Cut-and-paste textures, like a hand-made tape or burned CD. Plus Listening Age and Clubs.</p><p class="ss__cred mono">2025 Wrapped. Image: <a href="https://newsroom.spotify.com/2025-12-03/wrapped-marketing-campaign/" rel="noopener">Spotify</a></p></li>
+      <div class="cs" id="ch-anatomy">
+        <span class="cs__step">02 · Anatomy of a Wrapped story</span>
+        <h2>Seven parts on one screen</h2>
+        <p>Each Wrapped story follows the same plan, whatever the year’s look. Here is the 2026 Sound Status screen, taken apart. Tap or hover a number to see what each part does.</p>
+      </div>
+      <div class="cs cs__anat">
+        <figure class="cs__pic">
+          <img src="images/spotify-wrapped-sunday-special-anatomy.jpg" alt="A 2026 Wrapped story screen on a dark purple background: back arrow, Spotify logo and sound button at the top, the small line ‘Your sound status’, the big word ‘Married’, two glossy 3D cherries joined at the stem, a sentence saying 30% of your listening days went to the same artist, a Next arrow and a white ‘Share this story’ button." loading="lazy">
+          <span class="cs__pin" style="left:63%;top:5%" aria-hidden="true" data-k="1">1</span><span class="cs__pin" style="left:84%;top:19%" aria-hidden="true" data-k="2">2</span><span class="cs__pin" style="left:88%;top:25.5%" aria-hidden="true" data-k="3">3</span><span class="cs__pin" style="left:62%;top:41%" aria-hidden="true" data-k="4">4</span><span class="cs__pin" style="left:93%;top:79%" aria-hidden="true" data-k="5">5</span><span class="cs__pin" style="left:16%;top:89%" aria-hidden="true" data-k="6">6</span><span class="cs__pin" style="left:76%;top:90%" aria-hidden="true" data-k="7">7</span>
+          <figcaption class="cs__cap">Image: <a href="https://newsroom.spotify.com/2026-12-02/wrapped-listening-place-sound-status/" rel="noopener">Spotify</a>. Numbers added by Design Duniya.</figcaption>
+        </figure>
+        <ol class="cs__legend">
+          <li data-k="1"><b>Quiet top bar</b>Back, the Spotify mark and a sound toggle. Everything else on the screen is about you.</li>
+          <li data-k="2"><b>The set-up line</b>A small label tells you what is coming, so the reveal below lands harder.</li>
+          <li data-k="3"><b>The reveal</b>One or two words in huge type: the thing people screenshot. Readable even as a tiny thumbnail.</li>
+          <li data-k="4"><b>The visual</b>A shiny charm drawn by the illustrator Karan Singh. Each of the six statuses has its own.</li>
+          <li data-k="5"><b>The proof</b>One sentence with a real number, “30% of your listening days”, so the label feels earned, not random.</li>
+          <li data-k="6"><b>Next</b>Small and in the corner. You move at your own pace, like Reels.</li>
+          <li data-k="7"><b>Share this story</b>The only big button on the screen. Every story ends in a share.</li>
         </ol>
-        <div class="ss__cols">
-          <p>Some of these looks carried an idea, not just a colour scheme. In 2021, Spotify’s data team worked with the aura reader Mystic Michaela to give six moods (happy, calm and hopeful among them) a colour each. Your two strongest moods were blended into a gradient: your <b>Audio Aura</b>. It was abstract, flattering and impossible to compare like a chart, which made it perfect for posting.</p>
-          <p>In 2022 Wrapped sorted listeners into <b>16 listening personalities</b>. The design won Spotify a Bronze Lion for digital craft at Cannes in 2023, and the in-app experience took a Gold. For 2024, its tenth year, Spotify introduced a new typeface called Spotify Mix and a layered, high-energy palette. Rebecca Lim, its global brand design director, said that year’s design “truly stands apart from anything we’ve done before”.</p>
-          <p>2025 went the other way: a “visual mixtape”, built from gradients, textures and bold images, as if each Wrapped were a hand-decorated cassette. New stories included Listening Age, which guesses the era your taste belongs to, and Clubs, which put you into one of six groups shown as collectible pins.</p>
-        </div>
+      </div>
+      <script>
+      (function () {
+        var box = document.querySelector('.cs__anat'); if (!box) return;
+        function on(k) { box.querySelectorAll('[data-k]').forEach(function (e) { e.classList.toggle('is-on', e.getAttribute('data-k') === k); }); }
+        box.querySelectorAll('[data-k]').forEach(function (e) {
+          e.addEventListener('mouseenter', function () { on(e.getAttribute('data-k')); });
+          e.addEventListener('click', function () { on(e.getAttribute('data-k')); });
+        });
+        box.addEventListener('mouseleave', function () { on(''); });
+      })();
+      </script>
+
+      <div class="cs" id="ch-2">
+        <span class="cs__step">03 · Ten years, ten looks</span>
+        <h2>Same ritual, a new look every December</h2>
+        <p>Most products keep one look for years. Wrapped throws its look away every year. The data stories stay familiar, but the colours, type, shapes and motion change, so nobody can mistake this year’s posts for last year’s.</p>
+      </div>
+      <ol class="ss__time">
+        <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2015.jpg" alt="The 2015 Year in Music page: a pink and blue duotone photo behind the words Year in Music and a Get your Year in Music button." loading="lazy"></figure><span class="mono">2015</span><b>Year in Music</b><p>A web page in Spotify’s duotone style of the time, with a log-in button for your own stats.</p><p class="ss__cred mono">The first edition. Image: <a href="https://newsroom.spotify.com/2024-12-04/10-years-spotify-wrapped/" rel="noopener">Spotify</a></p></li>
+        <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2018.jpg" alt="A lilac 2018 Wrapped graphic: a big yellow 2018 with small square artist photos scattered around it and the line What the World Listened to in." loading="lazy"></figure><span class="mono">2018</span><b>Big numbers</b><p>Huge yellow years and pastel blocks. Still a website, with share cards for social media.</p><p class="ss__cred mono">2018 Wrapped. Image: <a href="https://newsroom.spotify.com/2018-12-06/relive-your-year-in-music-with-spotify-wrapped-2018/" rel="noopener">Spotify</a></p></li>
+        <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2019.jpg" alt="Two 2019 Wrapped phone screens on lime green: a dark Wrapped 2019 home with tiles for Your Top Songs 2019 and Best of the Decade, and a hot pink screen saying your sound changed with the seasons, with the word Spring." loading="lazy"></figure><span class="mono">2019</span><b>Inside the app</b><p>Lime and hot pink, a look back at the decade, and the tap-through story format.</p><p class="ss__cred mono">The first in-app Wrapped. Image: <a href="https://newsroom.spotify.com/2019-12-05/spotify-wrapped-2019-reveals-your-streaming-trends-from-2010-to-now/" rel="noopener">Spotify</a></p></li>
+        <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2020.jpg" alt="Rows of #2020WRAPPED in fat rounded letters on pink, some rows flipped upside down, in blue, peach and red gradients." loading="lazy"></figure><span class="mono">2020</span><b>Quizzes and badges</b><p>Gradient type on pink, plus quizzes, your top song’s journey and podcast minutes.</p><p class="ss__cred mono">2020 Wrapped. Image: <a href="https://newsroom.spotify.com/2020-12-01/6-new-features-to-unwrap-in-your-spotify-2020-wrapped/" rel="noopener">Spotify</a></p></li>
+        <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2021.jpg" alt="Three 2021 Wrapped phone screens on pale pink: a red swirl of the number 2021, and two Audio Aura screens with soft blurred gradients of orange, pink and lilac." loading="lazy"></figure><span class="mono">2021</span><b>Audio Aura</b><p>Your two strongest moods, turned into a soft swirl of colour. Also Wrapped Blend.</p><p class="ss__cred mono">Audio Aura. Image: <a href="https://newsroom.spotify.com/2021-12-01/learn-more-about-the-audio-aura-in-your-spotify-2021-wrapped-with-aura-reader-mystic-michaela/" rel="noopener">Spotify</a></p></li>
+        <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2022.jpg" alt="The 2022 Wrapped logo on purple: the word Wrapped in yellow over a big black 22, on an orange starburst framed by yellow dots." loading="lazy"></figure><span class="mono">2022</span><b>16 personalities</b><p>Loud stickers and starbursts, and a listening personality from 16 types.</p><p class="ss__cred mono">2022 Wrapped. Image: <a href="https://newsroom.spotify.com/2022-11-30/get-to-know-your-music-listening-personality-from-2022-wrapped/" rel="noopener">Spotify</a></p></li>
+        <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2023.jpg" alt="Three 2023 Wrapped phone screens on swirling purple and red: a coral 2023 Wrapped title, a lilac top artist screen, and a Shapeshifter listening card." loading="lazy"></figure><span class="mono">2023</span><b>Early-2000s</b><p>A design inspired by the early aughts, plus Sound Town and “Me in 2023”.</p><p class="ss__cred mono">2023 Wrapped. Image: <a href="https://newsroom.spotify.com/2023-11-29/wrapped-user-experience-2023/" rel="noopener">Spotify</a></p></li>
+        <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2024.jpg" alt="A city building at sunset wrapped in dark green 2024 Wrapped billboards, with a giant gold 3D Spotify logo on each corner." loading="lazy"></figure><span class="mono">2024</span><b>Ten years, new type</b><p>A bold, layered look and a new typeface, Spotify Mix, on billboards around the world.</p><p class="ss__cred mono">2024 Wrapped outdoors in Los Angeles. Image: <a href="https://newsroom.spotify.com/2024-12-04/10-years-spotify-wrapped/" rel="noopener">Spotify</a></p></li>
+        <li><figure class="ss__tfig"><img src="images/spotify-wrapped-sunday-special-2025.jpg" alt="The 2025 Wrapped logo on grainy black: the word Wrapped in black on a white strip, a gold 2025 behind it, black and white checker stripes and a white scribble." loading="lazy"></figure><span class="mono">2025</span><b>Visual mixtape</b><p>Cut-and-paste textures, like a hand-made tape or burned CD. Plus Listening Age and Clubs.</p><p class="ss__cred mono">2025 Wrapped. Image: <a href="https://newsroom.spotify.com/2025-12-03/wrapped-marketing-campaign/" rel="noopener">Spotify</a></p></li>
+      </ol>
+      <div class="cs">
+        <p>Some of these looks carried an idea, not just a colour scheme. In 2021, Spotify’s data team worked with the aura reader Mystic Michaela to give six moods (happy, calm and hopeful among them) a colour each. Your two strongest moods were blended into a gradient: your <b>Audio Aura</b>. It was abstract, flattering and impossible to compare like a chart, which made it perfect for posting.</p>
+        <p>In 2022 Wrapped sorted listeners into <b>16 listening personalities</b>. The design won Spotify a Bronze Lion for digital craft at Cannes in 2023, and the in-app experience took a Gold. For 2024, its tenth year, Spotify introduced a new typeface called Spotify Mix and a layered, high-energy palette. Rebecca Lim, its global brand design director, said that year’s design “truly stands apart from anything we’ve done before”.</p>
+        <p>2025 went the other way: a “visual mixtape”, built from gradients, textures and bold images, as if each Wrapped were a hand-decorated cassette. New stories included Listening Age, which guesses the era your taste belongs to, and Clubs, which put you into one of six groups shown as collectible pins.</p>
+      </div>
+      <figure class="article__post-after">
+        <img src="images/spotify-wrapped-sunday-special-clubs.jpg" alt="Six illustrated enamel-style pins for the 2025 Wrapped Clubs on a black and white striped background: a black cat with headphones, a purple robot face, a spiky orange flame creature, a blue planet, a pink flower with a smiling face and a yellow star creature." loading="lazy" style="display:block;width:100%;height:auto">
+        <figcaption class="mono" style="max-width:none">2025’s Clubs, drawn as pins: six listening styles, each with its own character. Image: <a href="https://newsroom.spotify.com/2025-12-03/2025-wrapped-user-experience/" rel="noopener">Spotify</a></figcaption>
+      </figure>
+
+      <div class="cs" id="ch-3">
+        <span class="cs__step">04 · The 2026 system</span>
+        <h2>Map lines that move to music</h2>
+        <p>This year’s Wrapped arrived on 2 December. Spotify says its look draws on the globe and on the contour lines of topographic maps, the lines that join places of the same height. Those lines were turned into soft, glowing forms, and for the first time some of them react to sound: as a song plays, the shapes swell and ripple with it.</p>
+        <p>Design Compass, which covered Spotify’s own write-up of the process, says the work was led by Ellen Pai, a brand design director, and that the globe is built from separate curved pieces that pulse outward and only form the Earth when they come together. Fast Company adds that one aura-like visual moves both with the music and with your finger.</p>
+        <p>The new stories build on that system. <b>Sound Status</b> puts your habits into one of six relationship-style statuses, from “Married” (loyal to the same artists) to a “Love Triangle” or “Single” (always discovering). <b>Listening Place</b> matches your year to a place, such as an empty 1990s pool in California, using clips filmed by Spotify staff on location rather than generated by AI. <b>Audio Twin</b> pairs you, anonymously, with a listener in another country who shares your taste, and hands you a song from their top tracks.</p>
+        <p>Your top artists become trading cards, your albums sit in a “crate” you flip through, and Listening Age returns with a guessing game. Wrapped Party, the group feature that launched in 2025, no longer needs everyone online at once: friends have 24 hours to join.</p>
+        <blockquote class="cs__quote">“This is not a presentation that you sit back and watch—you drive the car.”<cite>Marc Hazan, Spotify’s senior vice-president of marketing, to Fast Company</cite></blockquote>
+      </div>
+      <figure class="article__post-after">
+        <img src="images/spotify-wrapped-sunday-special-status.jpg" alt="Three 2026 Wrapped screens on dark purple: shiny 3D charms of a heart lock, binoculars and cherries under the line ‘You and your music had chemistry’; a ‘Your sound status: Married’ screen with two glossy cherries joined at the stem; and an Audio Twin screen saying your twin is close to Barcelona, Spain, with their age, star sign, usual listening time and join date." loading="lazy" style="display:block;width:100%;height:auto">
+        <figcaption class="mono" style="max-width:none">Sound Status and Audio Twin, one tap at a time. Screens cut out and arranged by Design Duniya. Images: <a href="https://newsroom.spotify.com/2026-12-02/wrapped-listening-place-sound-status/" rel="noopener">Spotify</a></figcaption>
+      </figure>
+      <figure class="article__post-after ss__narrow">
+        <img src="images/spotify-wrapped-sunday-special-age.jpg" alt="Three 2026 Wrapped screens with glowing green and blue ripples: ‘Last year you were 16’ with buttons to guess younger, the same or older; ‘You haven’t aged a day: 20’; and a Top Album Crate screen with a 2026 record sleeve and ‘You played 47 albums’." loading="lazy" style="display:block;width:100%;height:auto;margin:0 auto">
+        <figcaption class="mono" style="max-width:none">Listening Age 2.0 asks you to guess first, then reveals the answer; the album crate counts how many records you played. Screens cut out and arranged by Design Duniya. Images: <a href="https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/" rel="noopener">Spotify</a></figcaption>
+      </figure>
+      <div class="ss__pair">
         <figure class="article__post-after">
-          <img src="images/spotify-wrapped-sunday-special-clubs.jpg" alt="Six illustrated enamel-style pins for the 2025 Wrapped Clubs on a black and white striped background: a black cat with headphones, a purple robot face, a spiky orange flame creature, a blue planet, a pink flower with a smiling face and a yellow star creature." loading="lazy" style="display:block;width:100%;height:auto">
-          <figcaption class="mono" style="max-width:none">2025’s Clubs, drawn as pins: six listening styles, each with its own character. Image: <a href="https://newsroom.spotify.com/2025-12-03/2025-wrapped-user-experience/" rel="noopener">Spotify</a></figcaption>
+          <img src="images/spotify-wrapped-sunday-special-party.jpg" alt="Three 2026 Wrapped Party screens on a dark background: a home feed, a big round Spotify logo, and a ‘2026 Wrapped Party’ start screen in iridescent lettering." loading="lazy" style="display:block;width:100%;height:auto">
+          <figcaption class="mono" style="max-width:none">Wrapped Party, now played on your own time. Image: <a href="https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/" rel="noopener">Spotify</a></figcaption>
         </figure>
-      </section>
-
-      <section class="ss__ch" id="ch-3">
-        <p class="ss__no mono">03</p>
-        <h2>2026: map lines that move to music</h2>
-        <div class="ss__cols">
-          <p>This year’s Wrapped arrived on 2 December. Spotify says its look draws on the globe and on the contour lines of topographic maps, the lines that join places of the same height. Those lines were turned into soft, glowing forms, and for the first time some of them react to sound: as a song plays, the shapes swell and ripple with it.</p>
-          <p>Design Compass, which covered Spotify’s own write-up of the process, says the work was led by Ellen Pai, a brand design director, and that the globe is built from separate curved pieces that pulse outward and only form the Earth when they come together. Fast Company adds that one aura-like visual moves both with the music and with your finger.</p>
-          <p>The biggest new idea is <b>Sound Status</b>. Your habits put you into one of six relationship-style statuses, from “Married” (loyal to the same artists) to a “Love Triangle” or “Single” (always discovering). Each status is a small, shiny charm drawn by the illustrator Karan Singh. <b>Listening Place</b> matches your year to a place, such as an empty 1990s pool in California, using clips filmed by Spotify staff on location rather than generated by AI.</p>
-          <p><b>Audio Twin</b> pairs you, anonymously, with a listener in another country who shares your taste, and hands you a song from their top tracks. Your top artists become trading cards, your albums sit in a “crate” you flip through, and Listening Age returns with a guessing game. Wrapped Party, the group feature that launched in 2025, no longer needs everyone online at once: friends have 24 hours to join.</p>
-          <p>Marc Hazan, Spotify’s senior vice-president of marketing, described the pace to Fast Company: “This is not a presentation that you sit back and watch—you drive the car.” You swipe at your own speed, like Reels, instead of waiting for each slide.</p>
-        </div>
-        <figure class="article__post-after ss__narrow">
-          <img src="images/spotify-wrapped-sunday-special-age.jpg" alt="Three 2026 Wrapped screens with glowing green and blue ripples: ‘Last year you were 16’ with buttons to guess younger, the same or older; ‘You haven’t aged a day: 20’; and a Top Album Crate screen with a 2026 record sleeve and ‘You played 47 albums’." loading="lazy" style="display:block;width:100%;height:auto;margin:0 auto">
-          <figcaption class="mono" style="max-width:none">Listening Age 2.0 asks you to guess first, then reveals the answer; the album crate counts how many records you played. Screens cut out and arranged by Design Duniya. Images: <a href="https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/" rel="noopener">Spotify</a></figcaption>
+        <figure class="article__post-after">
+          <img src="images/spotify-wrapped-sunday-special-genre.jpg" alt="Four 2026 Wrapped top genre screens on a dark background, listing genres such as Reggaeton, Dance Pop, Latin Trap and Country Pop on colourful contour-line bars." loading="lazy" style="display:block;width:100%;height:auto">
+          <figcaption class="mono" style="max-width:none">Top 5 Genres: for the first time you can tap a genre to hear what it sounds like. Image: <a href="https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/" rel="noopener">Spotify</a></figcaption>
         </figure>
-        <div class="ss__pair">
-          <figure class="article__post-after">
-            <img src="images/spotify-wrapped-sunday-special-party.jpg" alt="Three 2026 Wrapped Party screens on a dark background: a home feed, a big round Spotify logo, and a ‘2026 Wrapped Party’ start screen in iridescent lettering." loading="lazy" style="display:block;width:100%;height:auto">
-            <figcaption class="mono" style="max-width:none">Wrapped Party, now played on your own time. Image: <a href="https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/" rel="noopener">Spotify</a></figcaption>
-          </figure>
-          <figure class="article__post-after">
-            <img src="images/spotify-wrapped-sunday-special-genre.jpg" alt="Four 2026 Wrapped top genre screens on a dark background, listing genres such as Reggaeton, Dance Pop, Latin Trap and Country Pop on colourful contour-line bars." loading="lazy" style="display:block;width:100%;height:auto">
-            <figcaption class="mono" style="max-width:none">Top 5 Genres: for the first time you can tap a genre to hear what it sounds like. Image: <a href="https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/" rel="noopener">Spotify</a></figcaption>
-          </figure>
-        </div>
-      </section>
+      </div>
 
-      <section class="ss__ch" id="ch-4">
-        <p class="ss__no mono">04</p>
+      <div class="cs" id="ch-4">
+        <span class="cs__step">05 · Outside the app</span>
         <h2>Billboards that read your playlists</h2>
-        <div class="ss__cols">
-          <p>Wrapped is also Spotify’s biggest ad campaign, and its outdoor work is famous for one trick: turning anonymous listening data into jokes. It started in November 2016 with “Thanks 2016, it’s been weird”, which The Drum called Spotify’s biggest global campaign yet, running in 14 territories. The UK billboards thanked the 3,749 people who streamed “It’s the End of the World as We Know It” on the day of the Brexit vote. Another asked the person who played “Sorry” 42 times on Valentine’s Day what they had done.</p>
-          <p>The campaign was made by Spotify’s in-house creative team, afaqs reported, and it won a Bronze Lion at Cannes. Spotify’s Seth Farban explained the thinking: “For us, data inspires and gives an insight into the emotion that people are expressing.”</p>
-          <p>The idea has grown every year. In 2018 some Premium users could submit their own share card to appear on billboards. In 2024 the campaign dressed whole buildings in Wrapped colours with giant 3D Spotify logos. For 2025 the logo itself was remade from flowers, plaid, slime and a tambourine. This year Spotify is hosting more than 20 fan events around the world, and artists, podcasters, authors and even advertisers get their own Wrapped pages.</p>
-        </div>
-        <blockquote class="ss__pull"><p>Your stats stopped being a report. They became a set of posts, already sized for your phone.</p></blockquote>
-      </section>
+        <p>Wrapped is also Spotify’s biggest ad campaign, and its outdoor work is famous for one trick: turning anonymous listening data into jokes. It started in November 2016 with “Thanks 2016, it’s been weird”, which The Drum called Spotify’s biggest global campaign yet, running in 14 territories. The UK billboards thanked the 3,749 people who streamed “It’s the End of the World as We Know It” on the day of the Brexit vote. Another asked the person who played “Sorry” 42 times on Valentine’s Day what they had done.</p>
+        <p>The campaign was made by Spotify’s in-house creative team, afaqs reported, and it won a Bronze Lion at Cannes.</p>
+        <blockquote class="cs__quote">“For us, data inspires and gives an insight into the emotion that people are expressing.”<cite>Seth Farban, Spotify, to afaqs (2016)</cite></blockquote>
+        <p>The idea has grown every year. In 2018 some Premium users could submit their own share card to appear on billboards. In 2024 the campaign dressed whole buildings in Wrapped colours with giant 3D Spotify logos. For 2025 the logo itself was remade from flowers, plaid, slime and a tambourine. This year Spotify is hosting more than 20 fan events around the world, and artists, podcasters, authors and even advertisers get their own Wrapped pages.</p>
+      </div>
 
-      <section class="ss__ch" id="ch-5">
-        <p class="ss__no mono">05</p>
+      <div class="cs" id="ch-5">
+        <span class="cs__step">06 · What went wrong</span>
         <h2>The year Wrapped flopped</h2>
-        <div class="ss__cols">
-          <p>Wrapped does not always land. In December 2024, many users called it boring. TechCrunch and Fast Company reported the main complaint: favourite stories such as the listening personality, Sound Town and Audio Aura were gone, and in their place came an AI-made podcast about your year, built with Google’s NotebookLM, and a “Musical Evolution” story. Some missed their top genres and top podcasts.</p>
-          <p>Fans linked the thin feel to Spotify’s layoffs at the end of 2023. Spotify said no generative AI was used to make the results or the design. The numbers held up anyway: Fast Company reported 245 million engaged users that year. But the lesson was clear. People want to feel seen by Wrapped, not summarised by a machine.</p>
-          <p>The 2025 edition reads like a reply. Spotify said it pushed to make Wrapped “rooted in human creativity and connection”, added nearly a dozen new stories and, TechCrunch noted, no consumer-facing AI feature. It reached 200 million people in its first day, 19% more than the year before. In 2026 Spotify went further and showed its working: tap the icon on any top list and a <b>Listening Receipt</b> explains exactly how it was counted.</p>
-        </div>
-        <figure class="article__post-after">
-          <img src="images/spotify-wrapped-sunday-special-receipts.jpg" alt="Five 2026 Wrapped screens on a dark background showing Listening Receipts: lists of top songs and artists, each with a receipt-style breakdown of plays, minutes and dates." loading="lazy" style="display:block;width:100%;height:auto">
-          <figcaption class="mono" style="max-width:none">Listening Receipts, new in 2026: the maths behind each top list, printed like a shop receipt. Image: <a href="https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/" rel="noopener">Spotify</a></figcaption>
-        </figure>
-      </section>
+        <p>Wrapped does not always land. In December 2024, many users called it boring. TechCrunch and Fast Company reported the main complaint: favourite stories such as the listening personality, Sound Town and Audio Aura were gone, and in their place came an AI-made podcast about your year, built with Google’s NotebookLM, and a “Musical Evolution” story. Some missed their top genres and top podcasts.</p>
+        <p>Fans linked the thin feel to Spotify’s layoffs at the end of 2023. Spotify said no generative AI was used to make the results or the design. The numbers held up anyway: Fast Company reported 245 million engaged users that year. But the lesson was clear. People want to feel seen by Wrapped, not summarised by a machine.</p>
+        <p>The 2025 edition reads like a reply. Spotify said it pushed to make Wrapped “rooted in human creativity and connection”, added nearly a dozen new stories and, TechCrunch noted, no consumer-facing AI feature.</p>
+        <div class="cs__big"><b>200M</b><span>people opened Wrapped 2025 in its first day, 19% more than the year before.</span></div>
+        <p>In 2026 Spotify went further and showed its working: tap the icon on any top list and a <b>Listening Receipt</b> explains exactly how it was counted.</p>
+      </div>
+      <figure class="article__post-after">
+        <img src="images/spotify-wrapped-sunday-special-receipts.jpg" alt="Five 2026 Wrapped screens on a dark background showing Listening Receipts: lists of top songs and artists, each with a receipt-style breakdown of plays, minutes and dates." loading="lazy" style="display:block;width:100%;height:auto">
+        <figcaption class="mono" style="max-width:none">Listening Receipts, new in 2026: the maths behind each top list, printed like a shop receipt. Image: <a href="https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/" rel="noopener">Spotify</a></figcaption>
+      </figure>
 
-      <section class="ss__ch" id="ch-6">
-        <p class="ss__no mono">06</p>
+      <div class="cs" id="ch-6">
+        <span class="cs__step">07 · The India angle</span>
         <h2>Wrapped in India</h2>
-        <div class="ss__cols">
-          <p>India is one of the countries that makes Wrapped huge. When Spotify reported its 2025 numbers, TechCrunch listed India among the six markets that drove them, next to the US, Indonesia, Japan, Colombia and Thailand.</p>
-          <p>The 2026 lists, reported by Business Today and The Hollywood Reporter India, show how Indian listening is changing. Arijit Singh is the country’s most-streamed artist for the eighth year running, and the only Indian in Spotify’s global top 10, at No. 9. But the top song is “Bairan” by Banjaare, the first Haryanvi song to lead India’s chart, and seven of the top 10 songs come from outside film music. The <i>Dhurandhar</i> soundtrack is the top album.</p>
-          <p>Indian music is travelling too. The Telegraph’s t2 reports that streams of Indian artists from outside India rose 15% this year, with Hanumankind’s “Big Dawgs” the most-exported song. For Indian designers, Wrapped is a reminder that the most shared screens are often the ones that reflect people back to themselves, in their own language and taste.</p>
-        </div>
-      </section>
+        <p>India is one of the countries that makes Wrapped huge. When Spotify reported its 2025 numbers, TechCrunch listed India among the six markets that drove them, next to the US, Indonesia, Japan, Colombia and Thailand.</p>
+        <p>The 2026 lists, reported by Business Today and The Hollywood Reporter India, show how Indian listening is changing. Arijit Singh is the country’s most-streamed artist for the eighth year running, and the only Indian in Spotify’s global top 10, at No. 9. But the top song is “Bairan” by Banjaare, the first Haryanvi song to lead India’s chart, and seven of the top 10 songs come from outside film music. The <i>Dhurandhar</i> soundtrack is the top album.</p>
+        <div class="cs__big"><b>+15%</b><span>rise in streams of Indian artists from outside India this year, led by Hanumankind’s “Big Dawgs”, says t2.</span></div>
+        <p>For Indian designers, Wrapped is a reminder that the most shared screens are often the ones that reflect people back to themselves, in their own language and taste.</p>
+      </div>
 
       <section class="ss__ch" id="ch-history">
-        <p class="ss__no mono">07</p>
-        <h2>Wrapped, year by year</h2>
+        <p class="cs__step">08 · Year by year</p>
+        <h2>Wrapped, 2015 to 2026</h2>
         <ol class="ss__years">
           <li class="is-lead"><span class="ss__yr mono">2015</span><div><b>Year in Music</b><p>Global charts, artists’ years and, for the first time, your own top songs. More than 5 million people use it.</p></div></li>
           <li><span class="ss__yr mono">2016</span><div><b>The name Wrapped</b><span class="ss__tag mono">Campaign</span><p>The “Your Top Songs” playlist arrives. In November, “Thanks 2016, it’s been weird” puts listening data on billboards in 14 territories.</p></div></li>
@@ -1022,7 +1104,7 @@ a.media:hover { text-decoration: none; }
       </section>
 
       <section class="ss__ch" id="ch-7">
-        <p class="ss__no mono">08</p>
+        <p class="cs__step">09 · Takeaways</p>
         <h2>What designers can take from Wrapped</h2>
         <ul class="ss__lessons">
           <li><b>Make the user the hero.</b> Wrapped is Spotify’s ad, but every screen is about you. People share what flatters them, not what sells to them.</li>
