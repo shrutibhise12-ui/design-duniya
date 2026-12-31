@@ -748,7 +748,7 @@ a.media:hover { text-decoration: none; }
       <a href="#" data-share="x">X</a>
       <a href="#" data-share="linkedin">LinkedIn</a>
       <button type="button" data-share="copy">Copy link</button>
-      <p class="article__rail-read mono">3 min read</p>
+      <p class="article__rail-read mono">4 min read</p>
     </aside>
     <article class="article">
       <p class="article__kick mono">News <span>/</span> Bikanervala</p>
@@ -756,29 +756,130 @@ a.media:hover { text-decoration: none; }
       <p class="article__standfirst">A Delhi court let a small sweet shop keep the name Bikaner Corner Wala, but not a label that copied Bikanervala’s red and yellow stripes and wedding-fringe border.</p>
       <div class="article__by">
         <span class="article__avatar" aria-hidden="true">DD</span>
-        <p>By <b>DD Desk</b><br><span class="mono mute">31 Dec 2026 &nbsp;·&nbsp; 3 min read</span></p>
+        <p>By <b>DD Desk</b><br><span class="mono mute">31 Dec 2026 &nbsp;·&nbsp; 4 min read</span></p>
       </div>
       <figure class="article__hero">
         <div class="media"><img src="images/bikanervala-label.jpg" alt="The Bikanervala sign at an outlet in Lucknow: red and yellow stripes on top, the name in white capitals and a row of yellow pennants with dots below."></div>
         <figcaption class="mono">The striped Bikanervala sign at its Lucknow outlet. Photo: Bikanervala, via <a href="https://bestmediainfo.com/mediainfo/mediainfo-marketing/bikanervala-bikaner-corner-wala-court-name-bikano-bikaji-haldiram-12964667" rel="noopener">BestMediaInfo</a></figcaption>
       </figure>
-      <div class="article__cols3">
-        <p>Look at a Bikanervala sign or sweet box and you see the same three parts every time. Red and yellow stripes run across the top like a festive awning. The name sits in chunky white capitals on a red band. And below it hangs a jhalar, the scalloped fringe you see on wedding tents, drawn here as a row of yellow pennants with small dots.</p>
-        <p>That look, not the name, is what a Delhi court has now protected. <a href="https://bestmediainfo.com/mediainfo/mediainfo-marketing/bikanervala-bikaner-corner-wala-court-name-bikano-bikaji-haldiram-12964667" rel="noopener">BestMediaInfo</a> explained the ruling on 30 December, after <a href="https://www.barandbench.com/news/litigation/bikanervala-has-no-monopoly-over-words-bikaner-and-vala-but-rivals-cant-use-similar-packaging-delhi-court" rel="noopener">Bar &amp; Bench</a> first reported it.</p>
-        <h2>The name stays</h2>
-        <p>Bikanervala sued a family-run shop in Rani Bagh, Delhi, called Bikaner Corner Wala, in September 2019. On 3 December a commercial court at Tis Hazari said “Bikaner” is a city and “wala” an everyday Hindi word, so no one can own either on its own. Bikanervala’s rights cover its full name. The company had itself told the Delhi High Court years earlier that it claimed no right over “Bikaner”.</p>
-        <h2>The label goes</h2>
-        <p>The shop’s label used the same stripes, the same white name on red and the same fringe, plus one extra line in blue. District Judge Anil Kumar Sisodia said it had “virtually copied the plaintiffs’ artistic work with minor changes”. The family must hand over every bag, box and carton with that label to be destroyed and pay Bikanervala ₹3 lakh (it had asked for ₹10 lakh).</p>
-        <p>For designers, it’s a neat lesson: a name built from common words is hard to defend, but a distinct visual system — colours, pattern and layout used the same way everywhere — can be.</p>
-        <h2>One city, many brands</h2>
-        <p>Bikano is Bikanervala’s own packaged-snacks brand, launched in 1988. Bikaji is a separate listed company, and Haldiram’s also traces its roots to Bikaner. The one name that is locked is Bikaneri Bhujia, which has a geographical indication until October 2028.</p>
+      <style>
+/* Design case study layout (single readable column) */
+.cs { margin-top: 36px; max-width: 40em; font: 400 18px/1.72 var(--sans); color: #1a1a1a; }
+.cs p { margin: 0 0 1.1em; }
+.cs a { text-decoration: underline; text-underline-offset: 3px; }
+.cs__lede { font-size: 21px; line-height: 1.55; color: #111; }
+.cs__step { display: block; margin: 56px 0 6px; font: 600 13px/1 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--hot); }
+.cs h2 { font: 700 clamp(26px, 3.2vw, 34px)/1.1 var(--head); margin: 0 0 18px; letter-spacing: -0.01em; }
+.cs__stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 32px 0 8px; border-top: 2px solid var(--ink); border-bottom: 1px solid #d6d6d6; }
+.cs__stats div { padding: 16px 14px 14px 0; }
+.cs__stats div + div { padding-left: 16px; border-left: 1px solid #d6d6d6; }
+.cs__stats b { display: block; font: 800 clamp(28px, 3.6vw, 40px)/1 var(--head); color: var(--ink); }
+.cs__stats span { display: block; margin-top: 6px; font-size: 14px; line-height: 1.35; color: #555; }
+.cs__anat { margin: 28px 0 8px; max-width: none; width: 100%; }
+.cs__pic { position: relative; margin: 0; }
+.cs__pic img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.cs__pin { position: absolute; transform: translate(-50%, -50%); width: 38px; height: 38px; border-radius: 50%; background: #111; color: #FFD60A; font: 800 18px/38px var(--head); text-align: center; box-shadow: 0 0 0 3px #FFD60A, 0 6px 14px rgba(0,0,0,.4); cursor: pointer; transition: transform .15s, background .15s, color .15s; }
+.cs__pin.is-on, .cs__pin:hover { transform: translate(-50%, -50%) scale(1.18); background: #FFD60A; color: #111; box-shadow: 0 0 0 3px #111, 0 6px 14px rgba(0,0,0,.4); }
+.cs__cap { margin: 10px 0 0; font: 400 12px/1.5 var(--mono, monospace); color: #666; }
+.cs__legend { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; counter-reset: k; }
+.cs__legend li { position: relative; padding: 14px 8px 14px 52px; border-top: 1px solid #d6d6d6; font-size: 15px; line-height: 1.45; color: #444; cursor: default; transition: background .15s; border-radius: 4px; }
+.cs__legend li::before { counter-increment: k; content: counter(k); position: absolute; left: 6px; top: 14px; width: 32px; height: 32px; border-radius: 50%; background: #111; color: #FFD60A; font: 800 15px/32px var(--head); text-align: center; }
+.cs__legend li.is-on { background: #FFF6C2; }
+.cs__legend li.is-on::before { background: #FFD60A; color: #111; }
+.cs__legend b { display: block; margin-bottom: 2px; font: 700 17px/1.25 var(--head); color: #111; }
+.cs__legend li:last-child { grid-column: 1 / -1; }
+.cs__big { margin: 32px 0; padding: 26px 0; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 22px; align-items: center; }
+.cs__big b { font: 800 clamp(56px, 8vw, 92px)/0.9 var(--head); color: var(--hot); }
+.cs__big span { font: 700 clamp(19px, 2.2vw, 24px)/1.3 var(--head); color: #111; }
+.cs__three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 28px 0 12px; width: min(100%, 980px); max-width: none; }
+.cs__card { margin: 0; border-top: 4px solid #C8102E; padding-top: 12px; }
+.cs__card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: 4px; }
+.cs__card h3 { margin: 12px 0 4px; font: 700 18px/1.2 var(--head); }
+.cs__card p { margin: 0; font-size: 15px; line-height: 1.5; color: #333; }
+.cs__card .mono { display: block; margin-top: 8px; font-size: 11px; color: #777; }
+.cs__quote { margin: 44px 0 8px; padding-left: 22px; border-left: 6px solid #FFD60A; font: 700 clamp(24px, 3vw, 32px)/1.25 var(--head); color: #111; }
+.cs__quote cite { display: block; margin-top: 10px; font: 400 14px/1.4 var(--sans); font-style: normal; color: #666; }
+@media (max-width: 760px) {
+  .cs { font-size: 17px; }
+  .cs__lede { font-size: 19px; }
+  .cs__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cs__stats div:nth-child(3) { padding-left: 0; border-left: 0; border-top: 1px solid #d6d6d6; }
+  .cs__stats div:nth-child(4) { border-top: 1px solid #d6d6d6; }
+  .cs__three { grid-template-columns: minmax(0, 1fr); }
+  .cs__legend { grid-template-columns: minmax(0, 1fr); }
+  .cs__legend li:last-child { grid-column: auto; }
+  .cs__big { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .cs__pin { width: 26px; height: 26px; font-size: 13px; line-height: 26px; box-shadow: 0 0 0 2px #FFD60A, 0 3px 8px rgba(0,0,0,.4); }
+}
+.cs__doc { margin: 26px 0 8px; }
+.cs__doc img { display:block; width:100%; height:auto; border:1px solid #e4dfd3; border-radius:6px; }
+.cs__cmp { width:100%; border-collapse:collapse; margin: 22px 0 10px; font-size:15px; line-height:1.45; }
+.cs__cmp th { text-align:left; font: 600 12px/1.2 var(--mono, monospace); letter-spacing:.06em; text-transform:uppercase; color:#666; padding:0 12px 10px 0; border-bottom:2px solid var(--ink); }
+.cs__cmp td { vertical-align:top; padding:12px 12px 12px 0; border-bottom:1px solid #d6d6d6; color:#333; }
+.cs__cmp td:first-child { font-weight:700; color:#111; width:26%; }
+.cs__cmp td:last-child { background:#FFF6C2; padding-left:10px; }
+.cs__list { margin: 0 0 1.1em; padding-left: 1.2em; }
+.cs__list li { margin-bottom: .5em; }
+@media (max-width: 760px) { .cs__cmp { font-size:14px; } .cs__cmp td:first-child { width:30%; } }
+</style>
+      <div class="cs">
+        <p class="cs__lede">Bikanervala’s sign is one of the most recognisable shopfronts in north India: stripes on top, a white name on red, a festive fringe below. This month a Delhi court said that look belongs to Bikanervala, even though the words “Bikaner” and “wala” belong to everyone. It is a clear case of a visual identity being stronger than a name.</p>
+        <div class="cs__stats">
+          <div><b>3</b><span>Parts in the sign: stripes, name band, fringe</span></div>
+          <div><b>2019</b><span>When Bikanervala filed the case</span></div>
+          <div><b>₹3 L</b><span>Damages awarded (it asked for ₹10 lakh)</span></div>
+          <div><b>0</b><span>Rights over the word “Bikaner” alone</span></div>
+        </div>
+
+        <span class="cs__step">01 · The design</span>
+        <h2>An awning, a name and a wedding fringe</h2>
+        <p>Every Bikanervala sign and sweet box is built from the same three layers, top to bottom. Tap or hover a number to match it with its part.</p>
       </div>
-      <figure class="article__post-after" style="background:none;padding:0">
-        <img src="images/bikanervala-label-outlet.jpg" alt="The full Bikanervala outlet in Lucknow, with marigold garlands at the entrance." loading="lazy" style="display:block;width:100%;height:auto;margin:0 auto;max-width:900px">
-        <figcaption class="mono" style="max-width:none">The whole outlet front. Photo: Bikanervala, via <a href="https://bestmediainfo.com/mediainfo/mediainfo-marketing/bikanervala-bikaner-corner-wala-court-name-bikano-bikaji-haldiram-12964667" rel="noopener">BestMediaInfo</a></figcaption>
-      </figure>
+      <div class="cs cs__anat">
+        <figure class="cs__pic">
+          <img src="images/bikanervala-label.jpg" alt="The Bikanervala sign with numbered markers on its stripes, name band and fringe." loading="lazy">
+          <span class="cs__pin" style="left:35%;top:21.5%" aria-hidden="true" data-k="1">1</span><span class="cs__pin" style="left:23.4%;top:33.6%" aria-hidden="true" data-k="2">2</span><span class="cs__pin" style="left:32.8%;top:43.3%" aria-hidden="true" data-k="3">3</span>
+          <figcaption class="cs__cap">Photo: Bikanervala, via <a href="https://bestmediainfo.com/mediainfo/mediainfo-marketing/bikanervala-bikaner-corner-wala-court-name-bikano-bikaji-haldiram-12964667" rel="noopener">BestMediaInfo</a>. Numbers added by Design Duniya.</figcaption>
+        </figure>
+        <ol class="cs__legend">
+          <li data-k="1"><b>Awning stripes</b>Red and yellow bands across the top, like a festive shop awning.</li><li data-k="2"><b>Name band</b>“BIKANERVALA” in chunky white capitals on red, easy to read from across a street.</li><li data-k="3"><b>Jhalar fringe</b>A row of yellow pennants with dots, borrowed from the scalloped fringe on wedding tents.</li>
+        </ol>
+      </div>
+      <script>
+      (function () {
+        var box = document.querySelector('.cs__anat'); if (!box) return;
+        function on(k) { box.querySelectorAll('[data-k]').forEach(function (e) { e.classList.toggle('is-on', e.getAttribute('data-k') === k); }); }
+        box.querySelectorAll('[data-k]').forEach(function (e) {
+          e.addEventListener('mouseenter', function () { on(e.getAttribute('data-k')); });
+          e.addEventListener('click', function () { on(e.getAttribute('data-k')); });
+        });
+        box.addEventListener('mouseleave', function () { on(''); });
+      })();
+      </script>
+      <div class="cs">
+        <p>Because the same three parts appear on signs, bags and boxes, people know the brand before they read it. That repetition is what the court ended up protecting. <a href="https://bestmediainfo.com/mediainfo/mediainfo-marketing/bikanervala-bikaner-corner-wala-court-name-bikano-bikaji-haldiram-12964667" rel="noopener">BestMediaInfo</a> explained the ruling on 30 December, after <a href="https://www.barandbench.com/news/litigation/bikanervala-has-no-monopoly-over-words-bikaner-and-vala-but-rivals-cant-use-similar-packaging-delhi-court" rel="noopener">Bar &amp; Bench</a> first reported it.</p>
+
+        <span class="cs__step">02 · The case</span>
+        <h2>The name stays</h2>
+        <p>In September 2019 Bikanervala sued a family-run shop in Rani Bagh, Delhi, called Bikaner Corner Wala. On 3 December a commercial court at Tis Hazari ruled that “Bikaner” is a city and “wala” an everyday Hindi word, so no one can own either on its own. Bikanervala’s rights cover its full name. The company had itself told the Delhi High Court years earlier that it claimed no right over “Bikaner”.</p>
+
+        <span class="cs__step">03 · The verdict</span>
+        <h2>The label goes</h2>
+        <div class="cs__big"><b>Copied</b><span>The rival label used the same stripes, the same white name on red and the same fringe, plus one blue line.</span></div>
+        <p>District Judge Anil Kumar Sisodia said the shop had “virtually copied the plaintiffs’ artistic work with minor changes”. The family must hand over every bag, box and carton with that label to be destroyed, and pay Bikanervala ₹3 lakh.</p>
+        <figure class="cs__doc">
+          <img src="images/bikanervala-label-outlet.jpg" alt="The full Bikanervala outlet in Lucknow, with marigold garlands at the entrance." loading="lazy">
+          <figcaption class="cs__cap">The whole outlet front, where the sign sits above the entrance. Photo: Bikanervala, via <a href="https://bestmediainfo.com/mediainfo/mediainfo-marketing/bikanervala-bikaner-corner-wala-court-name-bikano-bikaji-haldiram-12964667" rel="noopener">BestMediaInfo</a></figcaption>
+        </figure>
+
+        <span class="cs__step">04 · The lesson</span>
+        <h2>Protect the system, not just the word</h2>
+        <p>A name built from common words is hard to defend. A distinct visual system can be: the same colours, pattern and layout, used the same way everywhere. For brand designers, that is the case for building identities around a repeatable visual idea, not just a logo.</p>
+        <p>The name itself is crowded. Bikano is Bikanervala’s own packaged-snacks brand, launched in 1988. Bikaji is a separate listed company, and Haldiram’s also traces its roots to Bikaner. The one name that is locked is Bikaneri Bhujia, which has a geographical indication until October 2028.</p>
+        <blockquote class="cs__quote">You can share a city’s name. You can’t share its awning.<cite>Design Duniya</cite></blockquote>
+      </div>
       <div class="article__facts">
-        <div><p class="mono mute">What changed</p><p>A Delhi commercial court ruled that a rival’s sweet-shop label copied Bikanervala’s striped design; the rival keeps its name.</p></div>
+        <div><p class="mono mute">What changed</p><p>A Delhi commercial court ruled on 3 December that a rival sweet shop’s label copied Bikanervala’s striped design. The rival keeps its name, but the label goes and it pays ₹3 lakh.</p></div>
         <div><p class="mono mute">Why it works</p><ul class="why"><li>Stripes, a white name on red and a jhalar fringe form one repeatable system.</li><li>The same look runs from store signs to bags and boxes.</li><li>A visual identity can be protected even when the words can’t.</li></ul></div>
         <div class="source">
           <p class="mono mute">Source</p>
@@ -791,15 +892,15 @@ a.media:hover { text-decoration: none; }
       <ul>
         <li><a class="rel" href="designs-bill-digital-designs.html">
           <span class="rel__img tone-fog" style="--tone:#FAF7F0"><img src="images/designs-bill-digital-designs.jpg" alt="" loading="lazy"></span>
-          <span class="rel__txt"><span class="mono rel__k">Feature</span><span class="rel__t">A new law could protect app icons and fonts</span><span class="mono mute">6 min read</span></span>
+          <span class="rel__txt"><span class="mono rel__k">Feature</span><span class="rel__t">A new law could protect app icons and fonts</span><span class="mono mute">7 min read</span></span>
+        </a></li>
+        <li><a class="rel" href="whatsapp-2027-disco-ball.html">
+          <span class="rel__img tone-fog"><img src="images/whatsapp-2027-disco-ball.jpg" alt="" loading="lazy"></span>
+          <span class="rel__txt"><span class="mono rel__k">Updated</span><span class="rel__t">WhatsApp drops a disco ball for 2027</span><span class="mono mute">4 min read</span></span>
         </a></li>
         <li><a class="rel" href="gmail-settings-redesign.html">
           <span class="rel__img tone-fog"><img src="images/gmail-settings-redesign.jpg" alt="" loading="lazy"></span>
-          <span class="rel__txt"><span class="mono rel__k">News</span><span class="rel__t">Gmail’s Android settings get a tidy makeover</span><span class="mono mute">2 min read</span></span>
-        </a></li>
-        <li><a class="rel" href="royal-enfield-650-tripper.html">
-          <span class="rel__img tone-fog" style="--tone:#fff"><img src="images/royal-enfield-650-tripper.jpg" alt="" loading="lazy"></span>
-          <span class="rel__txt"><span class="mono rel__k">News</span><span class="rel__t">Royal Enfield’s 650 twins get a Tripper pod</span><span class="mono mute">2 min read</span></span>
+          <span class="rel__txt"><span class="mono rel__k">News</span><span class="rel__t">Gmail’s Android settings get a tidy makeover</span><span class="mono mute">3 min read</span></span>
         </a></li>
         <li><a class="rel" href="ios-27-home-screen-editing.html">
           <span class="rel__img tone-fog"><img src="images/ios-27-home-screen-editing.jpg" alt="" loading="lazy"></span>

@@ -748,7 +748,7 @@ a.media:hover { text-decoration: none; }
       <a href="#" data-share="x">X</a>
       <a href="#" data-share="linkedin">LinkedIn</a>
       <button type="button" data-share="copy">Copy link</button>
-      <p class="article__rail-read mono">2 min read</p>
+      <p class="article__rail-read mono">3 min read</p>
     </aside>
     <article class="article">
       <p class="article__kick mono">News <span>/</span> Gmail</p>
@@ -756,30 +756,140 @@ a.media:hover { text-decoration: none; }
       <p class="article__standfirst">Settings are now sorted into six rounded sections with an icon beside every option, in Google’s Material 3 Expressive style.</p>
       <div class="article__by">
         <span class="article__avatar" aria-hidden="true">DD</span>
-        <p>By <b>DD Desk</b><br><span class="mono mute">31 Dec 2026 &nbsp;·&nbsp; 2 min read</span></p>
+        <p>By <b>DD Desk</b><br><span class="mono mute">31 Dec 2026 &nbsp;·&nbsp; 3 min read</span></p>
       </div>
       <figure class="article__hero">
         <div class="media"><img src="images/gmail-settings-redesign.jpg" alt="Three Gmail settings screens on light blue: rounded cards for Account, Notifications, Apps in Gmail, Inbox, Compose and reply, General, and Email preferences."></div>
         <figcaption class="mono">Gmail’s redesigned settings on Android. Screenshots: <a href="https://9to5google.com/2026/12/30/gmail-settings-redesign-android/" rel="noopener">9to5Google</a></figcaption>
       </figure>
-      <div class="article__cols3">
-        <p>Gmail’s settings on Android used to open with a long “General” page followed by a list of your accounts. Now they look like the rest of Google’s newer apps. <a href="https://9to5google.com/2026/12/30/gmail-settings-redesign-android/" rel="noopener">9to5Google</a> reported on 30 December that the redesign has reached everyone on Gmail version 2026.12.07.x, after rolling out slowly over a few weeks. It is on iPhone too.</p>
-        <h2>Six groups, one icon each</h2>
-        <p>Everything now sits in six rounded containers with space between them, and every row gets a small coloured icon:</p>
-        <ul class="why"><li><b>Account</b></li><li><b>Notifications</b>: email alerts, ringing for calls</li><li><b>Apps in Gmail</b>: Chat, Meet</li><li><b>Inbox</b>: AI Inbox, inbox type, customisations, email preferences</li><li><b>Compose and reply</b>: vacation responder, signature, writing help</li><li><b>General</b>: theme, hide bottom bar on scroll, data usage, privacy, help</li></ul>
-        <p>Nothing seems to have been removed; it’s the same options, easier to scan. Inner pages such as Email preferences use the same rounded cards and big toggles.</p>
-        <p>Google Meet’s settings got the same treatment recently and Chat already had it. Docs, Drive, Keep, Sheets, Slides and Tasks are still waiting.</p>
+      <style>
+/* Design case study layout (single readable column) */
+.cs { margin-top: 36px; max-width: 40em; font: 400 18px/1.72 var(--sans); color: #1a1a1a; }
+.cs p { margin: 0 0 1.1em; }
+.cs a { text-decoration: underline; text-underline-offset: 3px; }
+.cs__lede { font-size: 21px; line-height: 1.55; color: #111; }
+.cs__step { display: block; margin: 56px 0 6px; font: 600 13px/1 var(--mono, monospace); letter-spacing: .08em; text-transform: uppercase; color: var(--hot); }
+.cs h2 { font: 700 clamp(26px, 3.2vw, 34px)/1.1 var(--head); margin: 0 0 18px; letter-spacing: -0.01em; }
+.cs__stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 32px 0 8px; border-top: 2px solid var(--ink); border-bottom: 1px solid #d6d6d6; }
+.cs__stats div { padding: 16px 14px 14px 0; }
+.cs__stats div + div { padding-left: 16px; border-left: 1px solid #d6d6d6; }
+.cs__stats b { display: block; font: 800 clamp(28px, 3.6vw, 40px)/1 var(--head); color: var(--ink); }
+.cs__stats span { display: block; margin-top: 6px; font-size: 14px; line-height: 1.35; color: #555; }
+.cs__anat { margin: 28px 0 8px; max-width: none; width: 100%; }
+.cs__pic { position: relative; margin: 0; }
+.cs__pic img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.cs__pin { position: absolute; transform: translate(-50%, -50%); width: 38px; height: 38px; border-radius: 50%; background: #111; color: #FFD60A; font: 800 18px/38px var(--head); text-align: center; box-shadow: 0 0 0 3px #FFD60A, 0 6px 14px rgba(0,0,0,.4); cursor: pointer; transition: transform .15s, background .15s, color .15s; }
+.cs__pin.is-on, .cs__pin:hover { transform: translate(-50%, -50%) scale(1.18); background: #FFD60A; color: #111; box-shadow: 0 0 0 3px #111, 0 6px 14px rgba(0,0,0,.4); }
+.cs__cap { margin: 10px 0 0; font: 400 12px/1.5 var(--mono, monospace); color: #666; }
+.cs__legend { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; counter-reset: k; }
+.cs__legend li { position: relative; padding: 14px 8px 14px 52px; border-top: 1px solid #d6d6d6; font-size: 15px; line-height: 1.45; color: #444; cursor: default; transition: background .15s; border-radius: 4px; }
+.cs__legend li::before { counter-increment: k; content: counter(k); position: absolute; left: 6px; top: 14px; width: 32px; height: 32px; border-radius: 50%; background: #111; color: #FFD60A; font: 800 15px/32px var(--head); text-align: center; }
+.cs__legend li.is-on { background: #FFF6C2; }
+.cs__legend li.is-on::before { background: #FFD60A; color: #111; }
+.cs__legend b { display: block; margin-bottom: 2px; font: 700 17px/1.25 var(--head); color: #111; }
+.cs__legend li:last-child { grid-column: 1 / -1; }
+.cs__big { margin: 32px 0; padding: 26px 0; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 22px; align-items: center; }
+.cs__big b { font: 800 clamp(56px, 8vw, 92px)/0.9 var(--head); color: var(--hot); }
+.cs__big span { font: 700 clamp(19px, 2.2vw, 24px)/1.3 var(--head); color: #111; }
+.cs__three { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 28px 0 12px; width: min(100%, 980px); max-width: none; }
+.cs__card { margin: 0; border-top: 4px solid #C8102E; padding-top: 12px; }
+.cs__card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; border-radius: 4px; }
+.cs__card h3 { margin: 12px 0 4px; font: 700 18px/1.2 var(--head); }
+.cs__card p { margin: 0; font-size: 15px; line-height: 1.5; color: #333; }
+.cs__card .mono { display: block; margin-top: 8px; font-size: 11px; color: #777; }
+.cs__quote { margin: 44px 0 8px; padding-left: 22px; border-left: 6px solid #FFD60A; font: 700 clamp(24px, 3vw, 32px)/1.25 var(--head); color: #111; }
+.cs__quote cite { display: block; margin-top: 10px; font: 400 14px/1.4 var(--sans); font-style: normal; color: #666; }
+@media (max-width: 760px) {
+  .cs { font-size: 17px; }
+  .cs__lede { font-size: 19px; }
+  .cs__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cs__stats div:nth-child(3) { padding-left: 0; border-left: 0; border-top: 1px solid #d6d6d6; }
+  .cs__stats div:nth-child(4) { border-top: 1px solid #d6d6d6; }
+  .cs__three { grid-template-columns: minmax(0, 1fr); }
+  .cs__legend { grid-template-columns: minmax(0, 1fr); }
+  .cs__legend li:last-child { grid-column: auto; }
+  .cs__big { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .cs__pin { width: 26px; height: 26px; font-size: 13px; line-height: 26px; box-shadow: 0 0 0 2px #FFD60A, 0 3px 8px rgba(0,0,0,.4); }
+}
+.cs__doc { margin: 26px 0 8px; }
+.cs__doc img { display:block; width:100%; height:auto; border:1px solid #e4dfd3; border-radius:6px; }
+.cs__cmp { width:100%; border-collapse:collapse; margin: 22px 0 10px; font-size:15px; line-height:1.45; }
+.cs__cmp th { text-align:left; font: 600 12px/1.2 var(--mono, monospace); letter-spacing:.06em; text-transform:uppercase; color:#666; padding:0 12px 10px 0; border-bottom:2px solid var(--ink); }
+.cs__cmp td { vertical-align:top; padding:12px 12px 12px 0; border-bottom:1px solid #d6d6d6; color:#333; }
+.cs__cmp td:first-child { font-weight:700; color:#111; width:26%; }
+.cs__cmp td:last-child { background:#FFF6C2; padding-left:10px; }
+.cs__list { margin: 0 0 1.1em; padding-left: 1.2em; }
+.cs__list li { margin-bottom: .5em; }
+@media (max-width: 760px) { .cs__cmp { font-size:14px; } .cs__cmp td:first-child { width:30%; } }
+</style>
+      <div class="cs">
+        <p class="cs__lede">Settings screens are where apps usually stop caring about design. Gmail’s used to open on a long “General” page followed by a list of accounts. Now it looks like Google’s newer apps: grouped, rounded and easy to scan. <a href="https://9to5google.com/2026/12/30/gmail-settings-redesign-android/" rel="noopener">9to5Google</a> reported on 30 December that the redesign has reached everyone on Gmail version 2026.12.07.x, after rolling out slowly over a few weeks. It is on iPhone too.</p>
+        <div class="cs__stats">
+          <div><b>6</b><span>Sections, grouped by task</span></div>
+          <div><b>1</b><span>Coloured icon on every row</span></div>
+          <div><b>0</b><span>Options removed</span></div>
+          <div><b>M3</b><span>Material 3 Expressive style</span></div>
+        </div>
+
+        <span class="cs__step">01 · Anatomy of the screen</span>
+        <h2>Five moves that make it scannable</h2>
+        <p>Here are the main pieces of the new design. Tap or hover a number to match it with its part.</p>
       </div>
-      <figure class="article__post-after" style="background:none;padding:0">
-        <img src="images/gmail-settings-redesign-pages.jpg" alt="Two Gmail settings screens side by side, showing all six sections." loading="lazy" style="display:block;width:100%;height:auto;margin:0 auto;max-width:640px">
-        <figcaption class="mono" style="max-width:none">The full settings list, top and bottom. Screenshots: <a href="https://9to5google.com/2026/12/30/gmail-settings-redesign-android/" rel="noopener">9to5Google</a></figcaption>
-      </figure>
-      <figure class="article__post-after" style="background:none;padding:0">
-        <img src="images/gmail-settings-redesign-meet.jpg" alt="Gmail’s Email preferences screen beside Google Meet’s settings." loading="lazy" style="display:block;width:100%;height:auto;margin:0 auto;max-width:640px">
-        <figcaption class="mono" style="max-width:none">Email preferences (left) and Google Meet’s settings. Screenshots: <a href="https://9to5google.com/2026/12/30/gmail-settings-redesign-android/" rel="noopener">9to5Google</a></figcaption>
-      </figure>
+      <div class="cs cs__anat" style="max-width:760px">
+        <figure class="cs__pic">
+          <img src="images/gmail-settings-redesign-pages.jpg" alt="Two Gmail settings screens with numbered markers on the back button, section labels, icons, rounded cards and toggles." loading="lazy">
+          
+          <span class="cs__pin" style="left:4.5%;top:10.5%" aria-hidden="true" data-k="1">1</span><span class="cs__pin" style="left:5.6%;top:17.3%" aria-hidden="true" data-k="2">2</span><span class="cs__pin" style="left:57.4%;top:32.4%" aria-hidden="true" data-k="3">3</span><span class="cs__pin" style="left:75.8%;top:74.7%" aria-hidden="true" data-k="4">4</span><span class="cs__pin" style="left:89.5%;top:66.5%" aria-hidden="true" data-k="5">5</span>
+          <figcaption class="cs__cap">Screenshots: <a href="https://9to5google.com/2026/12/30/gmail-settings-redesign-android/" rel="noopener">9to5Google</a>. Numbers added by Design Duniya.</figcaption>
+        </figure>
+        <ol class="cs__legend">
+          <li data-k="1"><b>Round back button</b>A soft circle behind the arrow, part of Material 3 Expressive’s bigger touch targets.</li><li data-k="2"><b>Section labels</b>Small coloured headings like Account, Notifications and Inbox break the list into groups.</li><li data-k="3"><b>Coloured icons</b>Every row gets an icon in a tinted circle, so you can find things by shape and colour.</li><li data-k="4"><b>Rounded cards</b>Rows in a group sit in one container with rounded corners and space around it.</li><li data-k="5"><b>Big toggles</b>Chunky switches with a tick or cross, easy to read and hard to miss.</li>
+        </ol>
+      </div>
+      <script>
+      (function () {
+        var box = document.querySelector('.cs__anat'); if (!box) return;
+        function on(k) { box.querySelectorAll('[data-k]').forEach(function (e) { e.classList.toggle('is-on', e.getAttribute('data-k') === k); }); }
+        box.querySelectorAll('[data-k]').forEach(function (e) {
+          e.addEventListener('mouseenter', function () { on(e.getAttribute('data-k')); });
+          e.addEventListener('click', function () { on(e.getAttribute('data-k')); });
+        });
+        box.addEventListener('mouseleave', function () { on(''); });
+      })();
+      </script>
+      <div class="cs">
+
+        <span class="cs__step">02 · The new order</span>
+        <h2>Six groups, sorted by what you’re doing</h2>
+        <ul class="cs__list">
+          <li><b>Account</b>: your profile.</li>
+          <li><b>Notifications</b>: email alerts, ringing for calls.</li>
+          <li><b>Apps in Gmail</b>: Chat and Meet.</li>
+          <li><b>Inbox</b>: AI Inbox, inbox type, customisations, email preferences.</li>
+          <li><b>Compose and reply</b>: vacation responder, signature, writing help.</li>
+          <li><b>General</b>: theme, hiding the bottom bar on scroll, data usage, privacy, help.</li>
+        </ul>
+        <p>Nothing seems to have been removed. It is the same set of options, just easier to scan.</p>
+        <figure class="cs__doc">
+          <img src="images/gmail-settings-redesign.jpg" alt="Three Gmail settings screens: the top and bottom of the main list and the Email preferences page." loading="lazy">
+          <figcaption class="cs__cap">The main list, top and bottom, and an inner page. Screenshots: <a href="https://9to5google.com/2026/12/30/gmail-settings-redesign-android/" rel="noopener">9to5Google</a></figcaption>
+        </figure>
+
+        <span class="cs__step">03 · Inside the pages</span>
+        <h2>The same style, all the way down</h2>
+        <p>Inner pages such as Email preferences use the same rounded cards and big toggles, with headings like “Action Confirmations” to group related switches.</p>
+        <figure class="cs__doc" style="max-width:640px">
+          <img src="images/gmail-settings-redesign-meet.jpg" alt="Gmail’s Email preferences screen beside Google Meet’s settings." loading="lazy">
+          <figcaption class="cs__cap">Email preferences (left) and Google Meet’s settings. Screenshots: <a href="https://9to5google.com/2026/12/30/gmail-settings-redesign-android/" rel="noopener">9to5Google</a></figcaption>
+        </figure>
+
+        <span class="cs__step">04 · The bigger picture</span>
+        <h2>One Google, one settings style</h2>
+        <p>Google Meet’s settings got the same treatment recently, and Chat already had it. Docs, Drive, Keep, Sheets, Slides and Tasks are still waiting. Once they catch up, every Google app’s settings will look and work the same.</p>
+        <blockquote class="cs__quote">The best settings redesign is the one where nothing moved, but everything got easier to find.<cite>Design Duniya</cite></blockquote>
+      </div>
       <div class="article__facts">
-        <div><p class="mono mute">What changed</p><p>Gmail for Android and iOS now groups its settings into six Material 3 Expressive sections with icons.</p></div>
+        <div><p class="mono mute">What changed</p><p>Gmail for Android and iOS now groups its settings into six Material 3 Expressive sections with icons, on version 2026.12.07.x.</p></div>
         <div><p class="mono mute">Why it works</p><ul class="why"><li>Grouping by task (Inbox, Compose) beats one long list.</li><li>Icons make rows quick to scan.</li><li>Rounded cards with space between them match Google’s newer apps.</li></ul></div>
         <div class="source">
           <p class="mono mute">Source</p>
@@ -792,15 +902,15 @@ a.media:hover { text-decoration: none; }
       <ul>
         <li><a class="rel" href="designs-bill-digital-designs.html">
           <span class="rel__img tone-fog" style="--tone:#FAF7F0"><img src="images/designs-bill-digital-designs.jpg" alt="" loading="lazy"></span>
-          <span class="rel__txt"><span class="mono rel__k">Feature</span><span class="rel__t">A new law could protect app icons and fonts</span><span class="mono mute">6 min read</span></span>
+          <span class="rel__txt"><span class="mono rel__k">Feature</span><span class="rel__t">A new law could protect app icons and fonts</span><span class="mono mute">7 min read</span></span>
+        </a></li>
+        <li><a class="rel" href="whatsapp-2027-disco-ball.html">
+          <span class="rel__img tone-fog"><img src="images/whatsapp-2027-disco-ball.jpg" alt="" loading="lazy"></span>
+          <span class="rel__txt"><span class="mono rel__k">Updated</span><span class="rel__t">WhatsApp drops a disco ball for 2027</span><span class="mono mute">4 min read</span></span>
         </a></li>
         <li><a class="rel" href="bikanervala-label.html">
           <span class="rel__img tone-fog"><img src="images/bikanervala-label.jpg" alt="" loading="lazy"></span>
-          <span class="rel__txt"><span class="mono rel__k">News</span><span class="rel__t">Bikanervala’s stripes win in court</span><span class="mono mute">3 min read</span></span>
-        </a></li>
-        <li><a class="rel" href="royal-enfield-650-tripper.html">
-          <span class="rel__img tone-fog" style="--tone:#fff"><img src="images/royal-enfield-650-tripper.jpg" alt="" loading="lazy"></span>
-          <span class="rel__txt"><span class="mono rel__k">News</span><span class="rel__t">Royal Enfield’s 650 twins get a Tripper pod</span><span class="mono mute">2 min read</span></span>
+          <span class="rel__txt"><span class="mono rel__k">News</span><span class="rel__t">Bikanervala’s stripes win in court</span><span class="mono mute">4 min read</span></span>
         </a></li>
         <li><a class="rel" href="ios-27-home-screen-editing.html">
           <span class="rel__img tone-fog"><img src="images/ios-27-home-screen-editing.jpg" alt="" loading="lazy"></span>
